@@ -1,0 +1,82 @@
+<shortcuts>
+	<shortcut>
+		<defaultID>inicio</defaultID>
+		<label>Inicio</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/home.png</icon>
+		<thumb />
+		<action>ActivateWindow(Home)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>peliculas</defaultID>
+		<label>Películas</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/film.png</icon>
+		<thumb />
+		<action>ActivateWindow(Videos,special://skin/extras/playlists/UnwatchedMovies.xsp,return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>series</defaultID>
+		<label>Series</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/tv.png</icon>
+		<thumb />
+		<action>ActivateWindow(Videos,special://skin/extras/playlists/RecentTvShows.xsp,return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>anime</defaultID>
+		<label>Anime</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/video.png</icon>
+		<thumb />
+		<action>ActivateWindow(Videos,"plugin://plugin.video.balandro/?channel=mainmenu&amp;action=channels&amp;extra=anime",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>tv</defaultID>
+		<label>TV</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/livetv.png</icon>
+		<thumb />
+		<action>ActivateWindow(TVChannels)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>favoritos</defaultID>
+		<label>Favoritos</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/favourites.png</icon>
+		<thumb />
+		<action>ActivateWindow(FavouritesBrowser)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>buscar</defaultID>
+		<label>Buscar</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/search.png</icon>
+		<thumb />
+		<action>RunScript(script.globalsearch)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>motores</defaultID>
+		<label>Motores</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/rocket.png</icon>
+		<thumb />
+		<action>ActivateWindow(Videos,Addons,return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>mantenimiento</defaultID>
+		<label>Mantenimiento</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/configure.png</icon>
+		<thumb />
+		<action>RunScript(service.kodi.mantenimiento)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID>ajustes</defaultID>
+		<label>Ajustes</label>
+		<label2>Custom item</label2>
+		<icon>special://skin/extras/icons/settings.png</icon>
+		<thumb />
+		<action>ActivateWindow(Settings)</action>
+		</shortcut>
+	</shortcuts>

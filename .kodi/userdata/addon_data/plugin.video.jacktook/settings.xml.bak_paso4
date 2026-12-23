@@ -1,0 +1,221 @@
+<settings version="2">
+    <setting id="source_select_theme" default="true">0</setting>
+    <setting id="auto_start_jacktook" default="true">false</setting>
+    <setting id="widget_refresh_timer" default="true">60</setting>
+    <setting id="widget_refresh_notification" default="true">true</setting>
+    <setting id="search_dialog_style" default="true">0</setting>
+    <setting id="update_action" default="true">0</setting>
+    <setting id="cache_enabled" default="true">true</setting>
+    <setting id="cache_expiration" default="true">24</setting>
+    <setting id="clear_cache_update" default="true">true</setting>
+    <setting id="addon_version">1.24.0</setting>
+    <setting id="torrent_enable">true</setting>
+    <setting id="torrent_client" default="true">Jacktorr</setting>
+    <setting id="real_debrid_enabled" default="true">false</setting>
+    <setting id="real_debid_authorized" default="true">false</setting>
+    <setting id="real_debrid_user" default="true" />
+    <setting id="real_debrid_token" default="true" />
+    <setting id="alldebrid_enabled" default="true">false</setting>
+    <setting id="alldebrid_authorized" default="true">false</setting>
+    <setting id="alldebrid_user" default="true" />
+    <setting id="alldebrid_token" default="true" />
+    <setting id="torbox_enabled" default="true">false</setting>
+    <setting id="torbox_user" default="true" />
+    <setting id="torbox_token" default="true" />
+    <setting id="offcloud_enabled" default="true">false</setting>
+    <setting id="offcloud_authorized" default="true">false</setting>
+    <setting id="offcloud_user" default="true" />
+    <setting id="offcloud_token" default="true" />
+    <setting id="premiumize_enabled" default="true">false</setting>
+    <setting id="premiumize_token" default="true" />
+    <setting id="premiumize_authorized" default="true">false</setting>
+    <setting id="premiumize_user" default="true" />
+    <setting id="easynews_enabled" default="true">false</setting>
+    <setting id="easynews_user" default="true" />
+    <setting id="easynews_password" default="true" />
+    <setting id="easynews_timeout" default="true">25</setting>
+    <setting id="show_uncached" default="true">true</setting>
+    <setting id="debrid_expiration_enabled" default="true">true</setting>
+    <setting id="debrid_expiration_threshold" default="true">3</setting>
+    <setting id="builtin_torrserver">true</setting>
+    <setting id="builtin_torrserver_port" default="true">5665</setting>
+    <setting id="builtin_torrserver_lan" default="true">false</setting>
+    <setting id="torrserver_host" default="true">127.0.0.1</setting>
+    <setting id="torrserver_port" default="true">5665</setting>
+    <setting id="torrserver_login" default="true" />
+    <setting id="torrserver_password" default="true" />
+    <setting id="torrserver_ssl" default="true">false</setting>
+    <setting id="ask_to_delete_torrent" default="true">true</setting>
+    <setting id="torrserver_jacktorr_migrated" default="true">false</setting>
+    <setting id="torrserver_daemon_auto_sync">true</setting>
+    <setting id="torrserver_daemon_CacheSize" default="true">25</setting>
+    <setting id="torrserver_daemon_ReaderReadAHead" default="true">95</setting>
+    <setting id="torrserver_daemon_PreloadCache" default="true">50</setting>
+    <setting id="torrserver_daemon_EnableIPv6" default="true">false</setting>
+    <setting id="torrserver_daemon_DisableTCP" default="true">false</setting>
+    <setting id="torrserver_daemon_DisableUTP" default="true">false</setting>
+    <setting id="torrserver_daemon_DisablePEX" default="true">false</setting>
+    <setting id="torrserver_daemon_DisableUPNP" default="true">false</setting>
+    <setting id="torrserver_daemon_DisableDHT" default="true">false</setting>
+    <setting id="torrserver_daemon_DisableUpload" default="true">false</setting>
+    <setting id="torrserver_daemon_ForceEncrypt" default="true">false</setting>
+    <setting id="torrserver_daemon_RetrackersMode" default="true">1</setting>
+    <setting id="torrserver_daemon_DownloadRateLimit" default="true">0</setting>
+    <setting id="torrserver_daemon_UploadRateLimit" default="true">0</setting>
+    <setting id="torrserver_daemon_ConnectionsLimit" default="true">40</setting>
+    <setting id="torrserver_daemon_PeersListenPort" default="true">0</setting>
+    <setting id="torrserver_daemon_DhtConnectionLimit" default="true">500</setting>
+    <setting id="torrserver_daemon_TorrentDisconnectTimeout" default="true">14</setting>
+    <setting id="torrserver_daemon_UseDisk" default="true">false</setting>
+    <setting id="torrserver_daemon_TorrentsSavePath" default="true">/opt/ts/torrents</setting>
+    <setting id="torrserver_daemon_RemoveCacheOnDrop" default="true">false</setting>
+    <setting id="torrserver_daemon_EnableDebug" default="true">false</setting>
+    <setting id="torrserver_daemon_EnableDLNA" default="true">false</setting>
+    <setting id="torrserver_daemon_EnableRutorSearch" default="true">false</setting>
+    <setting id="torrserver_daemon_EnableTorznabSearch" default="true">false</setting>
+    <setting id="stremio_enabled" default="true">false</setting>
+    <setting id="stremio_loggedin" default="true">false</setting>
+    <setting id="stremio_auth_key" default="true" />
+    <setting id="stremio_email" default="true" />
+    <setting id="stremio_pass" default="true" />
+    <setting id="stremio_only_catalogs" default="true">false</setting>
+    <setting id="nuvio_enabled" default="true">false</setting>
+    <setting id="nuvio_access_token" default="true" />
+    <setting id="nuvio_refresh_token" default="true" />
+    <setting id="nuvio_expires_at" default="true" />
+    <setting id="nuvio_authenticated" default="true">false</setting>
+    <setting id="nuvio_profile_id" default="true" />
+    <setting id="nuvio_sync_interval" default="true">15</setting>
+    <setting id="stremio_timeout" default="true">25</setting>
+    <setting id="jackett_enabled" default="true">false</setting>
+    <setting id="jackett_host" default="true" />
+    <setting id="jackett_port" default="true">9117</setting>
+    <setting id="jackett_apikey" default="true" />
+    <setting id="jackett_timeout" default="true">30</setting>
+    <setting id="prowlarr_enabled" default="true">false</setting>
+    <setting id="prowlarr_host" default="true" />
+    <setting id="prowlarr_port" default="true">9696</setting>
+    <setting id="prowlarr_apikey" default="true" />
+    <setting id="prowlarr_indexer_ids" default="true" />
+    <setting id="prowlarr_timeout" default="true">25</setting>
+    <setting id="radar_enabled">true</setting>
+    <setting id="jackgram_enabled" default="true">false</setting>
+    <setting id="jackgram_host" default="true" />
+    <setting id="jackgram_token" default="true" />
+    <setting id="external_scraper_enabled" default="true">false</setting>
+    <setting id="external_scraper_module" default="true" />
+    <setting id="external_scraper_module_name" default="true" />
+    <setting id="auto_play" default="true">false</setting>
+    <setting id="auto_play_quality" default="true">1080p</setting>
+    <setting id="super_quick_play" default="true">false</setting>
+    <setting id="silent_resume" default="true">false</setting>
+    <setting id="autoscrape_next_episode" default="true">false</setting>
+    <setting id="autoscrape_threshold" default="true">70</setting>
+    <setting id="autoscrape_episode_count" default="true">1</setting>
+    <setting id="autoscrape_ttl" default="true">4</setting>
+    <setting id="playnext_dialog_enabled" default="true">true</setting>
+    <setting id="playnext_time" default="true">50</setting>
+    <setting id="playnext_use_percentage" default="true">false</setting>
+    <setting id="playnext_percentage" default="true">95</setting>
+    <setting id="playnext_threshold" default="true">0</setting>
+    <setting id="playnext_auto_timeout" default="true">10</setting>
+    <setting id="volume_check_enabled" default="true">false</setting>
+    <setting id="volume_check_threshold" default="true">50</setting>
+    <setting id="auto_audio" default="true">false</setting>
+    <setting id="auto_audio_language" default="true">None</setting>
+    <setting id="skip_intro_enabled" default="true">false</setting>
+    <setting id="skip_intro_auto" default="true">false</setting>
+    <setting id="skip_credits_enabled" default="true">false</setting>
+    <setting id="stinger_notifications_enabled" default="true">true</setting>
+    <setting id="stinger_notification_time" default="true">180</setting>
+    <setting id="pause_bitrate_overlay" default="true">true</setting>
+    <setting id="stremio_bypass_addons" default="true">false</setting>
+    <setting id="stremio_bypass_addon_list" default="true">aiostreams</setting>
+    <setting id="indexers_total_results" default="true">100</setting>
+    <setting id="indexers_desc_length" default="true">0</setting>
+    <setting id="indexers_sort_by" default="true">Seeds</setting>
+    <setting id="search_title_language_mode" default="true">localized_first</setting>
+    <setting id="include_season_packs" default="true">true</setting>
+    <setting id="include_tvshow_specials" default="true">false</setting>
+    <setting id="bluray_hd_enabled" default="true">true</setting>
+    <setting id="web_hd_enabled" default="true">true</setting>
+    <setting id="dvd_tv_enabled" default="true">true</setting>
+    <setting id="cam_screener_enabled">true</setting>
+    <setting id="unknown_enabled" default="true">true</setting>
+    <setting id="unknown_quality_enabled" default="true">true</setting>
+    <setting id="codec_hevc_enabled" default="true">true</setting>
+    <setting id="codec_av1_enabled" default="true">true</setting>
+    <setting id="codec_h264_enabled" default="true">true</setting>
+    <setting id="dolby_vision_enabled" default="true">true</setting>
+    <setting id="hdr10_enabled" default="true">true</setting>
+    <setting id="hdr_enabled" default="true">true</setting>
+    <setting id="filter_size_enabled" default="true">false</setting>
+    <setting id="minimum_size" default="true">100</setting>
+    <setting id="maximum_size" default="true">20000</setting>
+    <setting id="subtitle_automation" default="true">false</setting>
+    <setting id="auto_subtitle_selection" default="true">false</setting>
+    <setting id="auto_subtitle_download" default="true">false</setting>
+    <setting id="subtitle_automation_migrated">true</setting>
+    <setting id="stremio_subtitle_enabled" default="true">false</setting>
+    <setting id="stremio_opensubtitles_enabled" default="true">true</setting>
+    <setting id="stremio_sub_addon_host" default="true">https://opensubtitles-v3.strem.io/</setting>
+    <setting id="stremio_subtitle_addons" default="true" />
+    <setting id="stremio_subtitle_addons_migrated" default="true">false</setting>
+    <setting id="subtitle_language">Spanish</setting>
+    <setting id="deepl_enabled" default="true">false</setting>
+    <setting id="deepl_api_key" default="true" />
+    <setting id="deepl_target_language" default="true">None</setting>
+    <setting id="anime_title_language" default="true">0</setting>
+    <setting id="fanart_client_key" default="true" />
+    <setting id="tmdb_api_key" default="true" />
+    <setting id="language">21</setting>
+    <setting id="image_resolution_tier" default="true">2</setting>
+    <setting id="excluded_languages" default="true">[]</setting>
+    <setting id="imdb_ratings_enabled" default="true">false</setting>
+    <setting id="rpdb_enabled" default="true">false</setting>
+    <setting id="rpdb_api_key" default="true" />
+    <setting id="use_broadcast_adjustment" default="true">false</setting>
+    <setting id="broadcast_offset" default="true">0</setting>
+    <setting id="mdblist_enabled" default="true">false</setting>
+    <setting id="mdblist_api_key" default="true" />
+    <setting id="trakt_enabled" default="true">false</setting>
+    <setting id="is_trakt_auth" default="true">false</setting>
+    <setting id="trakt_user" default="true" />
+    <setting id="trakt_client" default="true">687c707dc7073be777a6dd6869ffd9034109d75dcda6599a7273f49a68266ff8</setting>
+    <setting id="trakt_secret" default="true">3191ae63a3cf60d767b1d6fc1e39b1dedc6f3346b826d62901f9f2c3c9925e26</setting>
+    <setting id="trakt_calendar_previous_days" default="true">0</setting>
+    <setting id="trakt_calendar_future_days" default="true">14</setting>
+    <setting id="trakt_calendar_show_all" default="true">false</setting>
+    <setting id="trakt_scrobbling_enabled" default="true">true</setting>
+    <setting id="trakt_sync_interval" default="true">15</setting>
+    <setting id="simkl_enabled" default="true">false</setting>
+    <setting id="simkl_client_id" default="true" />
+    <setting id="simkl_access_token" default="true" />
+    <setting id="simkl_authenticated" default="true">false</setting>
+    <setting id="simkl_sync_activities" default="true" />
+    <setting id="simkl_sync_interval" default="true">15</setting>
+    <setting id="simkl_scrobbling_enabled" default="true">true</setting>
+    <setting id="yamtrack_enabled" default="true">false</setting>
+    <setting id="yamtrack_base_url" default="true" />
+    <setting id="yamtrack_token" default="true" />
+    <setting id="webdav_hostname" default="true" />
+    <setting id="webdav_username" default="true" />
+    <setting id="webdav_password" default="true" />
+    <setting id="webdav_port" default="true">8080</setting>
+    <setting id="webdav_remote_path" default="true" />
+    <setting id="settings_backup_strip_sensitive" default="true">true</setting>
+    <setting id="thread_number" default="true">8</setting>
+    <setting id="download_dir" default="true">special://profile/addon_data/plugin.video.jacktook/Downloads/</setting>
+    <setting id="organize_downloads" default="true">false</setting>
+    <setting id="download_folder_movies" default="true">Movies</setting>
+    <setting id="download_folder_tvshows" default="true">TV Shows</setting>
+    <setting id="saved_view_main">55</setting>
+    <setting id="saved_view_movies" default="true" />
+    <setting id="saved_view_tvshows" default="true" />
+    <setting id="saved_view_seasons" default="true" />
+    <setting id="saved_view_episodes" default="true" />
+    <setting id="saved_view_library" default="true" />
+    <setting id="saved_view_history" default="true" />
+    <setting id="saved_view_downloads" default="true" />
+    <setting id="donation_prompt_last_version">1.24.0</setting>
+</settings>

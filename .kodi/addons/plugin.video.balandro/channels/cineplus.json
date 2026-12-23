@@ -1,0 +1,17 @@
+{
+  "id": "cineplus",
+  "name": "CinePlus",
+  "thumbnail": "cineplus.jpg",
+
+  "active": true,
+
+  "searchable": true,
+  "search_types": ["all", "movie", "tvshow"],
+
+  "categories": ["movie", "tvshow"],
+  "language": ["cast", "lat", "vose"],
+
+  "clusters": ["suggested", "imdbpls", "news", "lasts", "rankings", "languages", "kids", "docs", "vos"],
+
+  "notes": "Películas por géneros."
+}

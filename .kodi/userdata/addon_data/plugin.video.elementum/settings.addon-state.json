@@ -1,0 +1,20 @@
+{
+  "trakt_username": "",
+  "simkl_username": "",
+  "mdblist_username": "",
+  "scrob_username": "",
+  "trakt_token": "",
+  "trakt_refresh_token": "",
+  "trakt_token_expiry": 0,
+  "simkl_token": "",
+  "simkl_refresh_token": "",
+  "simkl_token_expiry": 0,
+  "mdblist_token": "",
+  "mdblist_refresh_token": "",
+  "mdblist_token_expiry": 0,
+  "scrob_token": "",
+  "scrob_refresh_token": "",
+  "scrob_token_expiry": 0,
+  "opensubtitles_token": "",
+  "opensubtitles_token_expiry": 0
+}

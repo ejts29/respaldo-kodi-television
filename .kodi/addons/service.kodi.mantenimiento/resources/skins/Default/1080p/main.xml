@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">100</defaultcontrol>
+    <allowoverlay>false</allowoverlay>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>bg.png</texture>
+        </control>
+
+        <control type="group">
+            <left>60</left><top>38</top><width>1800</width><height>1005</height>
+
+            <control type="label">
+                <left>0</left><top>0</top><width>1200</width><height>75</height>
+                <font>font30</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <label>Mantenimiento Kodi</label>
+            </control>
+            <control type="label">
+                <left>0</left><top>68</top><width>1350</width><height>45</height>
+                <font>font13</font>
+                <textcolor>FFB0C4D8</textcolor>
+                <label>Proteccion activa</label>
+            </control>
+            <control type="label">
+                <left>0</left><top>102</top><width>1350</width><height>36</height>
+                <font>font12</font>
+                <textcolor>FF8FB0C8</textcolor>
+                <label>Panel principal · Estado general</label>
+            </control>
+
+            <!-- Memory card -->
+            <control type="image">
+                <left>0</left><top>142</top><width>878</width><height>315</height>
+                <texture colordiffuse="FF2A3440">panel.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left><top>142</top><width>878</width><height>9</height>
+                <texture colordiffuse="FF4A90C8">accent.png</texture>
+            </control>
+            <control type="label">
+                <left>38</left><top>172</top><width>802</width><height>52</height>
+                <font>font16</font><textcolor>FFFFFFFF</textcolor>
+                <label>Memoria (sistema)</label>
+            </control>
+            <control type="label" id="102">
+                <left>38</left><top>232</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Utilizada: ...</label>
+            </control>
+            <control type="label" id="103">
+                <left>38</left><top>278</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Disponible: ...</label>
+            </control>
+            <control type="label" id="101">
+                <left>38</left><top>322</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Total: ...</label>
+            </control>
+            <control type="label" id="104">
+                <left>38</left><top>382</top><width>802</width><height>45</height>
+                <font>font12</font><textcolor>FF9BC0E8</textcolor>
+                <label>Uso: ...</label>
+            </control>
+
+            <!-- Storage card -->
+            <control type="image">
+                <left>922</left><top>142</top><width>878</width><height>315</height>
+                <texture colordiffuse="FF2A3440">panel.png</texture>
+            </control>
+            <control type="image">
+                <left>922</left><top>142</top><width>878</width><height>9</height>
+                <texture colordiffuse="FF4A90C8">accent.png</texture>
+            </control>
+            <control type="label">
+                <left>960</left><top>172</top><width>802</width><height>52</height>
+                <font>font16</font><textcolor>FFFFFFFF</textcolor>
+                <label>Almacenamiento (volumen)</label>
+            </control>
+            <control type="label" id="112">
+                <left>960</left><top>232</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Ocupado: ...</label>
+            </control>
+            <control type="label" id="113">
+                <left>960</left><top>278</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Libre: ...</label>
+            </control>
+            <control type="label" id="111">
+                <left>960</left><top>322</top><width>802</width><height>45</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor>
+                <label>Capacidad: ...</label>
+            </control>
+            <control type="label" id="114">
+                <left>960</left><top>382</top><width>802</width><height>45</height>
+                <font>font12</font><textcolor>FF9BC0E8</textcolor>
+                <label>Uso: ...</label>
+            </control>
+
+            <!-- Kodi status panel -->
+            <control type="image">
+                <left>0</left><top>488</top><width>1800</width><height>142</height>
+                <texture colordiffuse="FF26303A">panel_soft.png</texture>
+            </control>
+            <control type="label">
+                <left>38</left><top>502</top><width>750</width><height>45</height>
+                <font>font14</font><textcolor>FFFFFFFF</textcolor>
+                <label>Estado de Kodi</label>
+            </control>
+            <control type="label" id="121">
+                <left>38</left><top>543</top><width>840</width><height>39</height>
+                <font>font13</font><textcolor>FFB8D7A8</textcolor>
+                <label>Espacio ocupado: ...</label>
+            </control>
+            <control type="label" id="123">
+                <left>38</left><top>582</top><width>840</width><height>36</height>
+                <font>font12</font><textcolor>FFE6EDF3</textcolor>
+                <label>Espacio necesario: ...</label>
+            </control>
+            <control type="label" id="124">
+                <left>930</left><top>543</top><width>832</width><height>39</height>
+                <font>font13</font><textcolor>FF9BC0E8</textcolor>
+                <label>Espacio recuperable: ...</label>
+            </control>
+            <control type="label" id="122">
+                <left>930</left><top>582</top><width>832</width><height>36</height>
+                <font>font12</font><textcolor>FFB0C4D8</textcolor>
+                <label>Consumo separado de recursos globales del sistema</label>
+            </control>
+
+            <!-- Main clean button -->
+            <control type="button" id="100">
+                <left>525</left><top>652</top><width>750</width><height>105</height>
+                <label>LIMPIAR</label>
+                <font>font30</font>
+                <align>center</align>
+                <aligny>center</aligny>
+                <textcolor>FFFFFFFF</textcolor>
+                <focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF46BE78">button_clean_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF2E8C5A">button_clean.png</texturenofocus>
+                <onup>204</onup>
+                <ondown>200</ondown>
+                <onleft>202</onleft>
+                <onright>203</onright>
+            </control>
+            <control type="label">
+                <left>150</left><top>765</top><width>1500</width><height>38</height>
+                <font>font12</font><textcolor>FF9FB2C3</textcolor>
+                <align>center</align>
+                <label>Mantenimiento seguro. Ningun archivo se elimina sin revision y autorizacion del usuario</label>
+            </control>
+
+            <!-- Secondary buttons -->
+            <control type="button" id="200">
+                <left>0</left><top>832</top><width>336</width><height>90</height>
+                <label>Informacion general</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onup>100</onup><ondown>100</ondown><onleft>204</onleft><onright>201</onright>
+            </control>
+            <control type="button" id="201">
+                <left>366</left><top>832</top><width>336</width><height>90</height>
+                <label>Complementos y paquetes</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onup>100</onup><ondown>100</ondown><onleft>200</onleft><onright>202</onright>
+            </control>
+            <control type="button" id="202">
+                <left>732</left><top>832</top><width>336</width><height>90</height>
+                <label>Archivos y almacenamiento</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onup>100</onup><ondown>100</ondown><onleft>201</onleft><onright>203</onright>
+            </control>
+            <control type="button" id="203">
+                <left>1098</left><top>832</top><width>336</width><height>90</height>
+                <label>Configuracion y recordatorios</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onup>100</onup><ondown>100</ondown><onleft>202</onleft><onright>204</onright>
+            </control>
+            <control type="button" id="204">
+                <left>1464</left><top>832</top><width>336</width><height>90</height>
+                <label>Diagnostico</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onup>100</onup><ondown>100</ondown><onleft>203</onleft><onright>200</onright>
+            </control>
+
+            <control type="label">
+                <left>0</left><top>952</top><width>1800</width><height>38</height>
+                <font>font12</font><textcolor>FF8096AA</textcolor>
+                <align>center</align>
+                <label>Use flechas y OK para navegar. Atras para salir.</label>
+            </control>
+        </control>
+    </controls>
+</window>

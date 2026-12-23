@@ -1,0 +1,6 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<smartplaylist type="tvshows">
+	<name>Favoritos de series</name>
+	<match>all</match>
+	<order direction="ascending">sorttitle</order>
+</smartplaylist>

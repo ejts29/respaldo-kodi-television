@@ -1,0 +1,6 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<smartplaylist type="movies">
+	<name>Favoritos de películas</name>
+	<match>all</match>
+	<order direction="ascending">sorttitle</order>
+</smartplaylist>

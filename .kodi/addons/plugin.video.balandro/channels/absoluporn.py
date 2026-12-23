@@ -1,0 +1,173 @@
+# -*- coding: utf-8 -*-
+
+import re
+
+from platformcode import config, logger
+from core.item import Item
+from core import httptools, scrapertools, servertools
+
+
+host = 'https://www.absoluporn.com'
+
+
+def do_downloadpage(url, post=None, headers=None):
+    # ~ por si viene de enlaces guardados
+    ant_hosts = ['http://www.absoluporn.com']
+
+    for ant in ant_hosts:
+        url = url.replace(ant, host)
+
+    data = httptools.downloadpage(url, post=post, headers=headers).data
+    return data
+
+
+def mainlist(item):
+    return mainlist_pelis(item)
+
+
+def mainlist_pelis(item):
+    logger.info()
+    itemlist = []
+
+    if not config.get_setting('ses_pin'):
+        if config.get_setting('adults_password'):
+            from modules import actions
+            if actions.adults_password(item) == False: return
+
+        config.set_setting('ses_pin', True)
+
+    itemlist.append(item.clone( title = 'Buscar vídeo ...', action = 'search', search_type = 'movie', search_video = 'adult', text_color = 'orange' ))
+
+    itemlist.append(item.clone( title = 'Catálogo', action = 'list_all', url = host + '/fr/wall-date-1.html' ))
+
+    itemlist.append(item.clone( title = 'Más populares', action = 'list_all', url = host + '/fr/wall-main-1.html' ))
+    itemlist.append(item.clone( title = 'Más valorados', action = 'list_all', url = host + '/fr/wall-note-1.html' ))
+
+    itemlist.append(item.clone( title = 'Long play', action = 'list_all', url = host + '/fr/wall-time-1.html' ))
+
+    itemlist.append(item.clone( title = 'Por canal', action = 'canales', url = host + '/fr' ))
+
+    itemlist.append(item.clone( title = 'Por categoría', action = 'categorias', url = host + '/fr' ))
+
+    return itemlist
+
+
+def canales(item):
+    logger.info()
+    itemlist = []
+
+    data = do_downloadpage(item.url)
+
+    bloque = scrapertools.find_single_match(data, '<div class="bloc-centre">.*?>Tags&nbsp;(.*?)>More sites')
+
+    matches = re.compile('&nbsp;<a href="(.*?)".*?class="link1b">(.*?)</a>', re.DOTALL).findall(bloque)
+
+    for url, title in matches:
+        if title == 'All tags': continue
+
+        url = url.replace('..', '')
+
+        url = url.replace('.html', '_date.html')
+
+        url = host + url
+
+        itemlist.append(item.clone (action='list_all', title=title, url=url, text_color = 'pink' ))
+
+    return sorted(itemlist,key=lambda x: x.title)
+
+
+def categorias(item):
+    logger.info()
+    itemlist = []
+
+    data = do_downloadpage(item.url)
+
+    bloque = scrapertools.find_single_match(data, '<div class="bloc-centre">(.*?)>Tags&nbsp;')
+
+    matches = re.compile('&nbsp;<a href="(.*?)".*?class="link1b">(.*?)</a>', re.DOTALL).findall(bloque)
+
+    for url, title in matches:
+        url = url.replace('..', '')
+
+        url = url.replace('.html', '_date.html')
+
+        url = host + url
+
+        itemlist.append(item.clone (action='list_all', title=title, url=url, text_color = 'moccasin' ))
+
+    return sorted(itemlist,key=lambda x: x.title)
+
+
+def list_all(item):
+    logger.info()
+    itemlist = []
+
+    data = do_downloadpage(item.url)
+    data = re.sub(r"\n|\r|\t|&nbsp;|<br>|<br/>", "", data)
+
+    patron = '<div class="thumb-main-titre"><a href="([^"]+)".*?title="([^"]+)".*?src="([^"]+)".*?<div class="time">(.*?)</div>'
+
+    matches = re.compile(patron,re.DOTALL).findall(data)
+
+    for url, title, thumb, time in matches:
+        url = url.replace('..', '')
+
+        url = host + url
+
+        titulo = "[COLOR tan]%s[/COLOR] %s" % (time, title)
+
+        itemlist.append(item.clone (action='findvideos', title=titulo, url=url, thumbnail=thumb, contentType = 'movie', contentTitle = title, contentExtra='adults') )
+
+    if itemlist:
+        next_page = scrapertools.find_single_match(data, '<span class="text16">\d+</span> <a href="..([^"]+)"')
+
+        if next_page:
+            next_page = host + next_page
+
+            itemlist.append(item.clone (action='list_all', title='Siguientes ...', url=next_page, text_color = 'coral') )
+
+    return itemlist
+
+
+def findvideos(item):
+    logger.info()
+    itemlist = []
+
+    if not config.get_setting('ses_pin'):
+        if config.get_setting('adults_password'):
+            from modules import actions
+            if actions.adults_password(item) == False: return
+
+        config.set_setting('ses_pin', True)
+
+    data = do_downloadpage(item.url)
+    data = re.sub(r"\n|\r|\t|&nbsp;|<br>|<br/>", "", data)
+
+    patron  = 'servervideo = \'([^\']+)\'.*?path = \'([^\']+)\'.*?filee = \'([^\']+)\'.*?'
+
+    matches = scrapertools.find_multiple_matches(data, patron)
+
+    for servervideo, path, filee in matches:
+        url = "%s%s56ea912c4df934c216c352fa8d623af3%s" % (servervideo, path, filee)
+
+        servidor = servertools.get_server_from_url(url)
+
+        url = servertools.normalize_url(servidor, url)
+
+        itemlist.append(Item( channel = item.channel, action='play', title='', url=url, server = servidor, language = 'Vo') )
+
+    return itemlist
+
+
+def search(item, texto):
+    logger.info()
+    try:
+        config.set_setting('search_last_video', texto)
+
+        item.url =  host + '/fr/search-%s-1.html' % (texto.replace(" ", "+"))
+        return list_all(item)
+    except:
+        import sys
+        for line in sys.exc_info():
+            logger.error("%s" % line)
+        return []

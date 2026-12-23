@@ -1,0 +1,10 @@
+{
+  "func": "trakt_auth",
+  "kwgs": {},
+  "time": "0.039 sec",
+  "data": {
+    "is_authorized": true,
+    "has_refresh_token": true,
+    "expires_in_timestamp": 1798315874
+  }
+}

@@ -1,0 +1,306 @@
+{
+    "action": "menu",
+    "alive": "??",
+    "category": "Hacktorrent",
+    "channel": "downloads",
+    "clean_plot": "Dexter Morgan despierta de un coma de diez semanas; mientras comienza una dolorosa recuperaci\u00f3n y se entera de que Harrison ha huido a Nueva York, tanto padre como hijo se ven obligados a enfrentarse a la oscuridad de la que han intentado escapar.",
+    "contentAction": "play",
+    "contentChannel": "hacktorrent",
+    "context": [
+        {
+            "action": "config_item",
+            "channel": "filtertools",
+            "list_language": [
+                "LAT",
+                "VO",
+                "VOS",
+                "CAST",
+                "VOSE"
+            ],
+            "list_quality": [
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip"
+            ],
+            "title": "FILTRO: Configurar"
+        },
+        {
+            "action": "copy_file",
+            "module": "url",
+            "title": "Copiar a Mis Torrents"
+        },
+        {
+            "action": "save_from_context",
+            "channel": "filtertools",
+            "from_channel": "hacktorrent",
+            "title": "FILTRO: A\u00f1adir 'LAT'"
+        }
+    ],
+    "downloadCompleted": 0,
+    "downloadFilename": ":ELEMENTUM: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat",
+    "downloadProgress": 1,
+    "downloadQueued": 0,
+    "downloadServer": {
+        "server": "torrent",
+        "url": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/6d826aae7d5df82b8ee7e8ba588cb32885e3533c.torrent"
+    },
+    "downloadSize": 0,
+    "downloadStatus": 5,
+    "fanart": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+    "headers": {
+        "Content-Type": "application/x-bittorrent",
+        "Referer": null
+    },
+    "headers_back": "",
+    "infoLabels": {
+        "IMDBNumber": "tt33043892",
+        "aired": "13/07/2025",
+        "castandrole": [
+            [
+                "Alfredo Diaz",
+                "Dwight"
+            ],
+            [
+                "Bokeem Woodbine",
+                "Captain Mixon"
+            ],
+            [
+                "Brian Cox",
+                "The New York Ripper"
+            ],
+            [
+                "Bryan Lillis",
+                "Ryan Foster"
+            ],
+            [
+                "Dallas Goldtooth",
+                "Dr. Edwin"
+            ],
+            [
+                "Dan Stevens",
+                "The Five Borough Killer"
+            ],
+            [
+                "Darius Jordan Lee",
+                "Lance Thomas"
+            ],
+            [
+                "David Magidoff",
+                "Teddy Reed"
+            ],
+            [
+                "David Shumbris",
+                "Jaywalker"
+            ],
+            [
+                "David Zayas",
+                "Angel Batista"
+            ],
+            [
+                "Desmond Harrington",
+                "Joseph Quinn"
+            ],
+            [
+                "Diego Aguirre",
+                "Officer Oskelwitz"
+            ],
+            [
+                "Dominic Fumusa",
+                "Melvin Oliva"
+            ],
+            [
+                "Eli Sherman",
+                "Young Dexter Morgan"
+            ],
+            [
+                "Emilia Su\u00e1rez",
+                "Elsa Rivera"
+            ],
+            [
+                "Erik King",
+                "Sergeant James Doakes"
+            ],
+            [
+                "Glen Llanes",
+                "Roy"
+            ],
+            [
+                "Isabella Star LaBlanc",
+                "Isabella"
+            ],
+            [
+                "Jack Alcott",
+                "Harrison Morgan"
+            ],
+            [
+                "James Remar",
+                "Harry Morgan"
+            ],
+            [
+                "Jason Alan Carvell",
+                "Stefan Pike"
+            ],
+            [
+                "Jimmy Smits",
+                "Miguel Prado"
+            ],
+            [
+                "John Lithgow",
+                "Arthur Mitchell"
+            ],
+            [
+                "John Maria Gutierrez",
+                "Jorge"
+            ],
+            [
+                "Jordan Bell",
+                "Dad"
+            ],
+            [
+                "Kadia Saraf",
+                "Claudette Wallace"
+            ],
+            [
+                "Marc Menchaca",
+                "Red"
+            ],
+            [
+                "McKaley Miller",
+                "Shauna"
+            ],
+            [
+                "Michael C. Hall",
+                "Dexter Morgan"
+            ],
+            [
+                "Nick DiBrizzi Jr.",
+                "Sanitation Worker"
+            ],
+            [
+                "Nona Parker Johnson",
+                "Fiona Mixon"
+            ],
+            [
+                "Ntare Guma Mbaho Mwine",
+                "Blessing Kamara"
+            ],
+            [
+                "Peter Dinklage",
+                "Leon Prater"
+            ],
+            [
+                "Richard Koons",
+                "Richard"
+            ],
+            [
+                "Uma Thurman",
+                "Charley Brown"
+            ],
+            [
+                "Xander Mateo",
+                "Young Brian"
+            ]
+        ],
+        "country": "EEUU, US",
+        "director": "Marcos Siega",
+        "episode": 1,
+        "episodio_air_date": "13/07/2025",
+        "episodio_imagen": "https://image.tmdb.org/t/p/original/cdxZjP0S2K1FGO3NiXbQAM6TqwS.jpg",
+        "episodio_sinopsis": "Dexter Morgan despierta de un coma de diez semanas; mientras comienza una dolorosa recuperaci\u00f3n y se entera de que Harrison ha huido a Nueva York, tanto padre como hijo se ven obligados a enfrentarse a la oscuridad de la que han intentado escapar.",
+        "episodio_titulo": "Un coraz\u00f3n palpitante\u2026",
+        "episodio_vote_average": 7.446,
+        "episodio_vote_count": 102,
+        "fanart": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+        "genre": "Crimen, Drama, Misterio",
+        "homepage": "https://www.paramountplus.com/shows/dexter-resurrection/",
+        "imdb_id": "tt33043892",
+        "in_production": true,
+        "last_air_date": "2026-12-20",
+        "last_episode_to_air": 10,
+        "last_series_episode_to_air": "2x8",
+        "mediatype": "episode",
+        "next_episode_air_date": "27/12/2026",
+        "number_of_episodes": 20,
+        "number_of_seasons": 2,
+        "original_language": "en",
+        "originaltitle": "Dexter: Resurrection",
+        "plot": "Dexter Morgan despierta de un coma de diez semanas; mientras comienza una dolorosa recuperaci\u00f3n y se entera de que Harrison ha huido a Nueva York, tanto padre como hijo se ven obligados a enfrentarse a la oscuridad de la que han intentado escapar.",
+        "popularity": 129.8036,
+        "poster_path": "https://image.tmdb.org/t/p/original/cdxZjP0S2K1FGO3NiXbQAM6TqwS.jpg",
+        "premiered": "13/07/2025",
+        "quality": "WEB-DL 1080p",
+        "rating": 7.446,
+        "season": 1,
+        "status": "Returning Series",
+        "studio": "Paramount+ with Showtime",
+        "tagline": "Est\u00e1 vivo y lo est\u00e1 matando.",
+        "temporada_air_date": "13/07/2025",
+        "temporada_nombre": "Temporada 1",
+        "temporada_num_episodios": 10,
+        "temporada_poster": "https://image.tmdb.org/t/p/original/qZS90EvZoZ7u5ATEB56frrKVCD3.jpg",
+        "temporada_sinopsis": "Unas semanas despu\u00e9s de Dexter: New Blood, Dexter Morgan persigue al desaparecido Harrison hasta Nueva York, donde el capit\u00e1n \u00c1ngel Batista les sigue de cerca desde Miami.",
+        "thumbnail": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+        "title": "Un coraz\u00f3n palpitante\u2026",
+        "title_from_channel": "dexter resurreccion",
+        "tmdb_id": "259909",
+        "tvdb_id": "452595",
+        "tvshowtitle": "Dexter Resurreccion",
+        "type": "Scripted",
+        "votes": 102,
+        "writer": "Clyde Phillips, Scott Reynolds",
+        "year": "2025"
+    },
+    "language": [
+        "LAT",
+        "DUAL"
+    ],
+    "list_language": [
+        "LAT",
+        "VO",
+        "VOS",
+        "CAST",
+        "VOSE"
+    ],
+    "list_quality": [
+        "HDTV-720p",
+        "HDTV",
+        "WEB-DL 1080p",
+        "4KWebRip"
+    ],
+    "matches": [
+        {
+            "action": "play",
+            "alive": "??",
+            "channel": "hacktorrent",
+            "episode": 1,
+            "language": [
+                "LAT",
+                "DUAL"
+            ],
+            "quality": "WEB-DL 1080p",
+            "season": 1,
+            "server": "torrent",
+            "title": "[[COLOR yellow]?[/COLOR]] [COLOR yellow][%s][/COLOR] [COLOR limegreen][WEB-DL 1080p][/COLOR] [COLOR red]['LAT', 'DUAL'][/COLOR] [1.62 GB Magnet]",
+            "torrent_info": "[1.62 GB Magnet]",
+            "url": "magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"
+        }
+    ],
+    "path": "1797870325.011874.json",
+    "play_type": "Ver",
+    "season_search": "Dexter Resurreccion",
+    "server": "torrent",
+    "setMimeType": "application/vnd.apple.mpegurl",
+    "size": "Magnet",
+    "thumbnail": "https://image.tmdb.org/t/p/original/cdxZjP0S2K1FGO3NiXbQAM6TqwS.jpg",
+    "title": "[[COLOR yellow]?[/COLOR]] [COLOR yellow][Torrent][/COLOR] [COLOR limegreen][WEB-DL 1080p][/COLOR] [COLOR red]['LAT', 'DUAL'][/COLOR] [1.62 GB Magnet]",
+    "torr_folder": "Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat",
+    "torrent_info": "[1.62 GB Magnet]",
+    "url": "magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+    "url_control": "magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+    "url_save_rec": [
+        "magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+        {}
+    ],
+    "url_tvshow": "https://hacktorrent.cc/wp-json/wpreact/v1/serie/dexter-resurreccion/related/"
+}

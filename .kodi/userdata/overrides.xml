@@ -1,0 +1,43 @@
+<overrides>
+    <shortcut>
+        <label>Inicio</label>
+        <action>ActivateWindow(Home)</action>
+    </shortcut>
+    <shortcut>
+        <label>Peliculas</label>
+        <action>ActivateWindow(Videos,MovieTitles,return)</action>
+    </shortcut>
+    <shortcut>
+        <label>Series</label>
+        <action>ActivateWindow(Videos,TVShowTitles,return)</action>
+    </shortcut>
+    <shortcut>
+        <label>Anime</label>
+        <action>ActivateWindow(Videos,AnimeTitles,return)</action>
+    </shortcut>
+    <shortcut>
+        <label>TV</label>
+        <action>ActivateWindow(Videos,LiveTV,return)</action>
+    </shortcut>
+    <shortcut>
+        <label>Favoritos</label>
+        <action>ActivateWindow(Favourites)</action>
+        <label2>Categorías: Favoritos de películas, Favoritos de series</label2>
+    </shortcut>
+    <shortcut>
+        <label>Buscar</label>
+        <action>RunScript(script.globalsearch)</action>
+    </shortcut>
+    <shortcut>
+        <label>Motores</label>
+        <action>ActivateWindow(Videos,AddonSources,return)</action>
+    </shortcut>
+    <shortcut>
+        <label>Mantenimiento</label>
+        <action>Maintenance</action>
+    </shortcut>
+    <shortcut>
+        <label>Ajustes</label>
+        <action>ActivateWindow(settings)</action>
+    </shortcut>
+</overrides>

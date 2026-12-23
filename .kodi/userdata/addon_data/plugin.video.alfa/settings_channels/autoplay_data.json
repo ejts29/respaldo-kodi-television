@@ -1,0 +1,772 @@
+{
+    "AUTOPLAY": {
+        "AUTOPLAY": {},
+        "allcalidad": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "fembed",
+                "streamtape",
+                "gvideo",
+                "Jawcloud"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "allpeliculas": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "streampe",
+                "fembed",
+                "jawcloud"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "animeflv": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "directo",
+                "rapidvideo",
+                "streamango",
+                "yourupload",
+                "mailru",
+                "netutv",
+                "okru"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "asialiveaction": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "gvideo",
+                "openload",
+                "streamango"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "cinecalidad": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "no filtrar",
+                "default"
+            ],
+            "servers": [
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamsb",
+                "streamlare",
+                "wolfstream",
+                "voe",
+                "mega",
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "cinemundo": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "okru"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 0,
+                "server_3": 0
+            }
+        },
+        "dontorrent": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 0,
+                "server_3": 0
+            }
+        },
+        "doramasyt": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "okru",
+                "streamtape",
+                "fembed",
+                "uqload",
+                "videobin"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "flizzmovies": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "vidguard",
+                "vidhidepro",
+                "streamwish",
+                "emturbovid"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "hacktorrent": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 0,
+                "server_3": 0
+            }
+        },
+        "henaojara": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "uqload",
+                "voe",
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamlare",
+                "wolfstream",
+                "mega"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "mejortorrent": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 0,
+                "server_3": 0
+            }
+        },
+        "pelisflix": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "Fembed",
+                "Streamtape",
+                "Doodstream",
+                "okru",
+                "gounlimited",
+                "gounlimited",
+                "VIP",
+                "Doodstream",
+                "Fembed",
+                "directo"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "pelisplus": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "directo",
+                "vidlox",
+                "fembed",
+                "uqload",
+                "gounlimited",
+                "fastplay",
+                "mixdrop",
+                "mystream"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "poseidonhd": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamsb",
+                "streamlare",
+                "wolfstream",
+                "voe",
+                "mega",
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "tiodonghua": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "default"
+            ],
+            "servers": [
+                "uqload",
+                "voe",
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamlare",
+                "wolfstream",
+                "mega"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "tubepelis": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "no filtrar",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "no filtrar",
+                "default"
+            ],
+            "servers": [
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamsb",
+                "streamlare",
+                "wolfstream",
+                "voe",
+                "mega",
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "tvanime": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "directo",
+                "fembed",
+                "streamtape",
+                "uqload",
+                "okru",
+                "streamsb"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "veranimeassistant": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "no filtrar",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "no filtrar",
+                "default"
+            ],
+            "servers": [
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamsb",
+                "streamlare",
+                "wolfstream",
+                "voe",
+                "mega",
+                "torrent"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "veronline": {
+            "quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "no filtrar",
+                "HDTV-720p",
+                "HDTV",
+                "WEB-DL 1080p",
+                "4KWebRip",
+                "no filtrar",
+                "default"
+            ],
+            "servers": [
+                "uqload",
+                "voe",
+                "streamtape",
+                "doodstream",
+                "okru",
+                "streamlare",
+                "wolfstream",
+                "mega"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 1,
+                "quality_3": 2,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 2
+            }
+        },
+        "zonaleros": {
+            "quality": [
+                "default"
+            ],
+            "servers": [
+                "gvideo",
+                "fembed"
+            ],
+            "settings": {
+                "active": false,
+                "custom_quality": false,
+                "custom_servers": false,
+                "plan_b": true,
+                "priority": 0,
+                "quality_1": 0,
+                "quality_2": 0,
+                "quality_3": 0,
+                "server_1": 0,
+                "server_2": 1,
+                "server_3": 0
+            }
+        }
+    }
+}

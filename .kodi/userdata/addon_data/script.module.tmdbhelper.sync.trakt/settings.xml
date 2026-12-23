@@ -1,0 +1,9 @@
+<settings version="2">
+    <setting id="token">{&quot;access_token&quot;:&quot;WNKWjjhHiiA6fom-0wDuCG_PCI_hdaoOfloqpAIcSB2PlQm4i8wP-bG2KRGqF_jd&quot;,&quot;token_type&quot;:&quot;bearer&quot;,&quot;expires_in&quot;:604800,&quot;refresh_token&quot;:&quot;VuPa7cB6k-h-6_rTVZFYSMGhgWGpv9GTalUMFNCTdOKIJGsrLYqjt-C_lBHIyShA&quot;,&quot;scope&quot;:&quot;public offline_access&quot;,&quot;created_at&quot;:1797711074}</setting>
+    <setting id="credentials_migrated">true</setting>
+    <setting id="cache_own_lists" default="true">true</setting>
+    <setting id="genre_icon_location" default="true" />
+    <setting id="use_airtime" default="true">false</setting>
+    <setting id="use_calendar" default="true">false</setting>
+    <setting id="preferences_migrated">true</setting>
+</settings>

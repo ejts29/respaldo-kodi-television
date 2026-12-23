@@ -1,0 +1,236 @@
+{
+  "general": {
+    "additional_filters": false,
+    "allow_noseeds": false,
+    "cookie_sync_enabled": true,
+    "cookie_sync_filename": "kevast-gist-default.json",
+    "filter_1080p": true,
+    "filter_240p": false,
+    "filter_2k": true,
+    "filter_3d": false,
+    "filter_480p": true,
+    "filter_4k": true,
+    "filter_720p": true,
+    "filter_brrip": true,
+    "filter_cam": false,
+    "filter_dvd": true,
+    "filter_dvdscr": true,
+    "filter_hdrip": true,
+    "filter_hdtv": true,
+    "filter_iptvrip": true,
+    "filter_line": false,
+    "filter_quotes": false,
+    "filter_screener": true,
+    "filter_telesync": false,
+    "filter_trailer": false,
+    "filter_tvrip": true,
+    "filter_vhsrip": false,
+    "filter_webdl": true,
+    "filter_workprint": false,
+    "kodi_language": true,
+    "language_priority": "kodi",
+    "max_results": 10,
+    "max_size": 100,
+    "max_size_episodes": 100,
+    "max_size_movies": 100,
+    "max_size_seasons": 100,
+    "min_size": 0,
+    "min_size_episodes": 0,
+    "min_size_movies": 0,
+    "min_size_seasons": 0,
+    "overwrite_anime_original_title": 1,
+    "require_episode": false,
+    "require_keywords": true,
+    "require_release_type": true,
+    "require_resolution": true,
+    "require_size": true,
+    "separate_sizes": false,
+    "sort_by": 3,
+    "use_debug_parser": false
+  },
+  "providers": {
+    "0day": {
+      "enabled": false
+    },
+    "1337x": {
+      "enabled": true
+    },
+    "anidub": {
+      "enabled": true
+    },
+    "anilibria": {
+      "enabled": true
+    },
+    "animaunt": {
+      "enabled": true
+    },
+    "animelayer": {
+      "enabled": false
+    },
+    "arabp2p": {
+      "enabled": false
+    },
+    "baibako": {
+      "enabled": false
+    },
+    "bithumen": {
+      "enabled": false
+    },
+    "bitsearch": {
+      "enabled": true
+    },
+    "bluebird": {
+      "enabled": false
+    },
+    "bt4g": {
+      "enabled": true
+    },
+    "cpasbien": {
+      "enabled": true
+    },
+    "electrotorrent": {
+      "enabled": false
+    },
+    "extranet": {
+      "enabled": true
+    },
+    "extratorrent": {
+      "enabled": true
+    },
+    "eztv": {
+      "enabled": true
+    },
+    "filelist": {
+      "enabled": false
+    },
+    "gimmepeers": {
+      "enabled": false
+    },
+    "glotorrents": {
+      "enabled": true
+    },
+    "hd-torrents": {
+      "enabled": false
+    },
+    "helltorrents": {
+      "enabled": false
+    },
+    "idope": {
+      "enabled": true
+    },
+    "ilcorsaroblu": {
+      "enabled": false
+    },
+    "ilcorsaronero": {
+      "enabled": true,
+      "contains": "shows"
+    },
+    "iptorrents": {
+      "enabled": false
+    },
+    "itorrent": {
+      "enabled": true
+    },
+    "kinozal": {
+      "enabled": false
+    },
+    "knaben": {
+      "enabled": true
+    },
+    "leproduction": {
+      "enabled": true
+    },
+    "limetorrents": {
+      "enabled": true
+    },
+    "linkomanija": {
+      "enabled": false
+    },
+    "lostfilm": {
+      "enabled": false
+    },
+    "megapeer": {
+      "enabled": true
+    },
+    "mvgroup": {
+      "enabled": false
+    },
+    "ncore": {
+      "enabled": false
+    },
+    "newstudio": {
+      "enabled": true
+    },
+    "nnmclub": {
+      "enabled": false
+    },
+    "nyaa": {
+      "enabled": true
+    },
+    "piratbit": {
+      "enabled": true
+    },
+    "rustorka": {
+      "enabled": false
+    },
+    "rutor": {
+      "enabled": true
+    },
+    "rutracker": {
+      "enabled": false
+    },
+    "seedpool": {
+      "enabled": false
+    },
+    "thepiratebay": {
+      "enabled": true,
+      "contains": "shows"
+    },
+    "toloka": {
+      "enabled": false
+    },
+    "torlock": {
+      "enabled": true
+    },
+    "torrent9": {
+      "enabled": true
+    },
+    "torrentday": {
+      "enabled": false
+    },
+    "torrentdownloads": {
+      "enabled": true
+    },
+    "torrentfunk": {
+      "enabled": true
+    },
+    "torrentgalaxy": {
+      "enabled": true
+    },
+    "torrentio": {
+      "enabled": true
+    },
+    "torrentleech": {
+      "enabled": false
+    },
+    "torrentlt": {
+      "enabled": false
+    },
+    "uhdbits": {
+      "enabled": false
+    },
+    "uindex": {
+      "enabled": true
+    },
+    "yourbittorrent": {
+      "enabled": true
+    },
+    "yts": {
+      "enabled": true
+    },
+    "ztracker": {
+      "enabled": false
+    }
+  },
+  "burst_import": "imported"
+}

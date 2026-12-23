@@ -1,0 +1,8 @@
+{
+  "name": "Balandro",
+  "plugin": "plugin.video.balandro",
+  "priority": 200,
+  "is_resolvable": "false",
+  "search_movie": "plugin://plugin.video.balandro/?channel=search&action=search&buscando={title_+}&search_type=movie",
+  "search_episode": "plugin://plugin.video.balandro/?channel=search&action=search&buscando={showname_+}&search_type=tvshow"
+}

@@ -1,0 +1,15 @@
+{
+    "settings": {
+        "CAPTURE_THRU_BROWSER_in_use": "",
+        "UNRAR_in_use": false,
+        "allow_seeding": true,
+        "btdigg_status": " /search?order=2&p=0&q=dexter+resurreccion+.mkv (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x11bd45f0>, 'Connection to btdig.com timed out. (connect timeout=5)'))",
+        "magnet2torrent": false,
+        "mct_background_download": true,
+        "mct_rar_unpack": true,
+        "torrent_cached_list": [],
+        "torrent_client": 0,
+        "unrar_device": "android-x64 - v.Assistant",
+        "unrar_path": "/data/user/0/org.xbmc.kodi/files/unrar"
+    }
+}

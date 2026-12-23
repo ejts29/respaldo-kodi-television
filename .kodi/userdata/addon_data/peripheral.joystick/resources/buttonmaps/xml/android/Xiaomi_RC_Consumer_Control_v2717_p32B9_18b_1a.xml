@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<buttonmap>
+    <device name="Xiaomi RC Consumer Control" provider="android" vid="2717" pid="32B9" buttoncount="18" axiscount="1">
+        <configuration />
+        <controller id="game.controller.default">
+            <feature name="a" button="7" />
+            <feature name="back" button="0" />
+            <feature name="down" button="5" />
+            <feature name="guide" button="2" />
+            <feature name="left" button="6" />
+            <feature name="right" button="4" />
+            <feature name="start" button="1" />
+            <feature name="up" button="3" />
+        </controller>
+    </device>
+</buttonmap>

@@ -1,0 +1,19 @@
+2026/12/21 15:46:41 UTC0 No migration needed for Settings/BitTorr (already exists or no data)
+2026/12/21 15:46:41 UTC0 Viewed migration result: 0 migrated, 0 skipped
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new DB "JsonDB", total 1 DBs registered
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new route "default" for DB "JsonDB", total 1 routes
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new route "settings" for DB "JsonDB", total 2 routes
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new DB "TDB", total 2 DBs registered
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new route "viewed" for DB "TDB", total 3 routes
+2026/12/21 15:46:41 UTC0 XPathDBRouter: Registered new route "torrents" for DB "TDB", total 4 routes
+2026/12/21 15:46:41 UTC0 Storage: Settings->JSON, Viewed->BBolt, Torrents->BBolt
+2026/12/21 15:46:41 UTC0 Check web port 5665 on [127.0.0.1]
+2026/12/21 15:46:41 UTC0 Start TorrServer MatriX.152 torrent v1.2.31
+2026/12/21 15:46:41 UTC0 Local IPs: [192.168.1.102]
+2026/12/21 15:46:41 UTC0 Set listen port to random autoselect (0)
+2026/12/21 15:46:41 UTC0 Client config: {"CacheSize":26214400,"ReaderReadAHead":95,"PreloadCache":50,"UseDisk":false,"TorrentsSavePath":"/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.jacktook/torrserver/torrents","RemoveCacheOnDrop":false,"ForceEncrypt":false,"RetrackersMode":1,"TrackersListURL":"","DefaultTrackers":"http://retracker.local/announce\nhttp://bt4.t-ru.org/ann?magnet\nhttp://retracker.mgts.by:80/announce\nhttp://tracker.city9x.com:2710/announce\nhttp://tracker.electro-torrent.pl:80/announce\nhttp://tracker.internetwarriors.net:1337/announce\nhttp://tracker2.itzmx.com:6961/announce\nudp://opentor.org:2710\nudp://public.popcorn-tracker.org:6969/announce\nudp://tracker.opentrackr.org:1337/announce\nhttp://bt.svao-ix.ru/announce\nudp://explodie.org:6969/announce\nwss://tracker.btorrent.xyz\nwss://tracker.openwebtorrent.com","TorrentDisconnectTimeout":14,"EnableDebug":false,"EnableDLNA":false,"EnableBonjour":true,"FriendlyName":"","EnableRutorSearch":false,"EnableTorznabSearch":false,"TorznabUrls":null,"TMDBSettings":{"APIKey":"","APIURL":"https://api.themoviedb.org","ImageURL":"https://image.tmdb.org","ImageURLRu":"https://imagetmdb.com"},"EnableIPv6":false,"DisableTCP":false,"DisableUTP":false,"DisableUPNP":false,"DisableDHT":false,"DisablePEX":false,"DisableUpload":false,"DownloadRateLimit":0,"UploadRateLimit":0,"ConnectionsLimit":40,"PeersListenPort":0,"EnableLPD":true,"LPDIPv6":false,"SslPort":0,"SslCert":"","SslKey":"","ResponsiveMode":true,"ShowFSActiveTorr":true,"StoreSettingsInJson":true,"StoreViewedInJson":false,"TrackTimecode":false,"MergeAllM3U":false}
+2026/12/21 15:46:41 UTC0 PublicIp4: 186.107.198.136
+2026/12/21 15:46:41 UTC0 MCP Streamable HTTP endpoint /mcp
+2026/12/21 15:46:41 UTC0 Internal loopback listener at 127.0.0.1:40821 (TorrServer's own requests only)
+2026/12/21 15:46:41 UTC0 Start http server at 127.0.0.1:5665
+2026/12/21 15:46:41 UTC0 trackerslist loaded from https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best_ip.txt: 20 remote + 14 local

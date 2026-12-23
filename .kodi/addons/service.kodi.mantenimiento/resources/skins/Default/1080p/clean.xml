@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">401</defaultcontrol>
+    <allowoverlay>false</allowoverlay>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>bg.png</texture>
+        </control>
+        <control type="group">
+            <left>210</left><top>105</top><width>1500</width><height>870</height>
+            <control type="image">
+                <left>0</left><top>0</top><width>1500</width><height>870</height>
+                <texture colordiffuse="FF2A3440">panel.png</texture>
+            </control>
+            <control type="image">
+                <left>0</left><top>0</top><width>1500</width><height>9</height>
+                <texture colordiffuse="FF4A90C8">accent.png</texture>
+            </control>
+
+            <control type="label" id="10">
+                <left>60</left><top>45</top><width>1380</width><height>75</height>
+                <font>font30</font><textcolor>FFFFFFFF</textcolor><align>center</align>
+                <label>Revision completada</label>
+            </control>
+            <control type="label" id="11">
+                <left>60</left><top>120</top><width>1380</width><height>52</height>
+                <font>font14</font><textcolor>FFB0C4D8</textcolor><align>center</align>
+                <label>Estado general</label>
+            </control>
+
+            <control type="image">
+                <left>120</left><top>210</top><width>1260</width><height>255</height>
+                <texture colordiffuse="FF26303A">panel_soft.png</texture>
+            </control>
+            <control type="label" id="101">
+                <left>180</left><top>248</top><width>1140</width><height>60</height>
+                <font>font16</font><textcolor>FFFFFFFF</textcolor><align>center</align>
+                <label>Espacio que se puede recuperar: 0 KB</label>
+            </control>
+            <control type="label" id="102">
+                <left>180</left><top>322</top><width>1140</width><height>52</height>
+                <font>font14</font><textcolor>FFB8D7A8</textcolor><align>center</align>
+                <label>Kodi no necesita limpieza</label>
+            </control>
+            <control type="label" id="103">
+                <left>180</left><top>382</top><width>1140</width><height>52</height>
+                <font>font13</font><textcolor>FFE6EDF3</textcolor><align>center</align>
+                <label>No hay archivos seguros para eliminar.</label>
+            </control>
+
+            <control type="label" id="104">
+                <left>150</left><top>510</top><width>1200</width><height>105</height>
+                <font>font13</font><textcolor>FF9FB2C3</textcolor><align>center</align>
+                <wrapmultiline>true</wrapmultiline>
+                <label>Se han protegido los datos de Kodi y de tus complementos. No se ha borrado nada.</label>
+            </control>
+
+            <control type="button" id="401">
+                <left>525</left><top>660</top><width>450</width><height>98</height>
+                <label>LIMPIAR AHORA</label>
+                <font>font16</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFFFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF46BE78">button_clean_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF2E8C5A">button_clean.png</texturenofocus>
+                <onleft>402</onleft><onright>402</onright><onup>402</onup><ondown>402</ondown>
+            </control>
+            <control type="button" id="402">
+                <left>570</left><top>772</top><width>360</width><height>75</height>
+                <label>VOLVER AL INICIO</label>
+                <font>font13</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE6EDF3</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                <texturefocus colordiffuse="FF4A90C8">button_focus.png</texturefocus>
+                <texturenofocus colordiffuse="FF3A4652">button.png</texturenofocus>
+                <onleft>401</onleft><onright>401</onright><onup>401</onup><ondown>401</ondown>
+            </control>
+        </control>
+    </controls>
+</window>

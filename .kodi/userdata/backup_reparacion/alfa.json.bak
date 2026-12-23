@@ -1,0 +1,7 @@
+{
+  "name": "Alfa",
+  "plugin": "plugin.video.alfa",
+  "priority": 100,
+  "play_movie": "plugin://plugin.video.alfa/?action=new_search&channel=search&mode=movie&search_text={title}",
+  "play_episode": "plugin://plugin.video.alfa/?action=new_search&channel=search&mode=tvshow&search_text={showname}"
+}

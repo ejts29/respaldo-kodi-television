@@ -1,0 +1,7 @@
+{
+   name: Alfa Search,
+  id: search,
+  enabled: true,
+  active: true,
+  include_in_global_search: true
+}

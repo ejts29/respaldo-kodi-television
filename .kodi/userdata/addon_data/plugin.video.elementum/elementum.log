@@ -1,0 +1,1296 @@
+INFO  main         ▶ main             [0mStarting Elementum daemon in shared library mode
+INFO  main         ▶ main             [0mVersion: 0.1.120 LibTorrent: 1.1.14.0 Go: go1.27.4, Threads: 4
+Redirecting Stdout/Stderr to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/elementum.log
+[36mDEBU  xbmc         ▶ ProbeLocalHost   [0mAdding local host 127.0.0.1
+INFO  config       ▶ Reload           [0mReloading configuration...
+INFO  config       ▶ importConfig     [0mImporting configuration from a file at: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/settings.json
+INFO  config       ▶ Reload           [0mSetting custom profile path to: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/
+[32mNOTI  config       ▶ Reload           [0mPaths translated by Kodi: Download: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum , Library: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum_library/ , Torrents: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum , Profile: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/ , Default Storage: Memory
+INFO  config       ▶ Reload           [0mUsing download path: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+INFO  config       ▶ Reload           [0mUsing library path: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum_library/
+INFO  config       ▶ Reload           [0mUsing torrents path: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum
+INFO  config       ▶ Reload           [0mElementum is running in server mode
+[31mERRO  config       ▶ ToInt            [0mSetting 'memory_played_buffer' not found!
+[31mERRO  config       ▶ ToBool           [0mSetting 'auto_adjust_buffer_size' not found!
+[31mERRO  config       ▶ ToBool           [0mSetting 'disable_upload' not found!
+[31mERRO  config       ▶ ToBool           [0mSetting 'use_libtorrent_deadline' not found!
+INFO  config       ▶ Reload           [0mUsing configuration: &config.Configuration{
+  DownloadPath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum",
+  TorrentsPath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum",
+  LibraryPath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum_library/",
+  Info: &xbmc.AddonInfo{
+    Author: "elgatito",
+    Changelog: "",
+    Description: "Elementum es un motor de búsqueda y transmisión torrent. No navega por sitios web torrent por razones legales. Sin embargo, llama a complementos especialmente diseñados para ello (denominados providers o proveedores) que se instalan por separado.[CR]Este proyecto es un fork de los bien conocidos, pero ya sin soporte proyectos Pulsar/Quasar de steeve y scakemyer.[CR]",
+    Disclaimer: "El autor no posee ni aloja ningún contenido que se encuentre a través de este complemento. El autor no está unido ni relacionado de ninguna manera con Kodi, Team Kodi, o XBMC Foundation.",
+    Fanart: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.elementum/fanart.jpg",
+    Home: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/",
+    Icon: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.elementum/icon.png",
+    ID: "plugin.video.elementum",
+    Name: "Elementum",
+    Path: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/addons/plugin.video.elementum/",
+    Profile: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/",
+    TempPath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum",
+    Stars: "-1",
+    Summary: "Elementum: Transmisión de medios",
+    Type: "xbmc.python.pluginsource",
+    Version: "0.1.120",
+    Xbmc: "/data/user/0/org.xbmc.kodi/cache/apk/assets/",
+  },
+  Platform: &xbmc.Platform{
+    OS: "android",
+    Arch: "arm",
+    Version: "",
+    Kodi: 21,
+    Build: "21.3 (21.3.0) Git:20251031-a3a448d26b",
+  },
+  Language: "es",
+  SecondLanguage: "en",
+  InterfaceLanguage: "-",
+  Region: "US",
+  TemporaryPath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum",
+  ProfilePath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/",
+  HomePath: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/",
+  XbmcPath: "/data/user/0/org.xbmc.kodi/cache/apk/assets/",
+  SpoofUserAgent: 0,
+  DownloadFileStrategy: 0,
+  KeepDownloading: 1,
+  KeepFilesPlaying: 1,
+  KeepFilesFinished: 1,
+  UseTorrentHistory: true,
+  TorrentHistorySize: 50,
+  UseFanartTv: false,
+  DisableBgProgress: false,
+  DisableBgProgressPlayback: true,
+  ForceUseTrakt: false,
+  UseCacheSelection: true,
+  UseCacheSearch: false,
+  UseCacheTorrents: true,
+  CacheSearchDuration: 180,
+  ShowFilesWatched: true,
+  ResultsPerPage: 20,
+  GreetingEnabled: true,
+  EnableOverlayStatus: true,
+  SilentStreamStart: false,
+  AutoYesEnabled: true,
+  AutoYesTimeout: 5,
+  ChooseStreamAutoMovie: false,
+  ChooseStreamAutoShow: false,
+  ChooseStreamAutoSearch: false,
+  ForceLinkType: false,
+  AddSpecials: false,
+  AddEpisodeNumbers: true,
+  ShowUnairedSeasons: false,
+  ShowUnairedEpisodes: false,
+  ShowEpisodesOnReleaseDay: false,
+  ShowUnwatchedEpisodesNumber: true,
+  ShowSeasonsAll: true,
+  ShowSeasonsOrder: 0,
+  ShowSeasonsSpecials: true,
+  SmartEpisodeStart: true,
+  SmartEpisodeMatch: true,
+  SmartEpisodeChoose: true,
+  LibraryReadOnly: false,
+  LibraryEnabled: true,
+  LibrarySyncEnabled: true,
+  LibrarySyncPlaybackEnabled: true,
+  LibraryUpdate: 0,
+  LibrarySyncKodiRemovals: false,
+  StrmLanguage: "es",
+  LibraryNFOMovies: true,
+  LibraryNFOShows: true,
+  PlaybackPercent: 85,
+  DownloadStorage: 1,
+  SkipBurstSearch: false,
+  SkipRepositorySearch: false,
+  AutoMemorySize: true,
+  AutoKodiBufferSize: true,
+  AutoAdjustMemorySize: true,
+  AutoMemorySizeStrategy: 1,
+  MemorySize: 149955864,
+  MemoryPlayedBuffer: 0,
+  AutoAdjustBufferSize: false,
+  MinCandidateSize: 104857600,
+  MinCandidateShowSize: 4194304,
+  BufferTimeout: 60,
+  BufferSize: 20971520,
+  EndBufferSize: 4194304,
+  KodiBufferSize: 0,
+  UploadRateLimit: 0,
+  DownloadRateLimit: 0,
+  AutoloadTorrents: true,
+  AutoloadTorrentsPaused: true,
+  LimitAfterBuffering: false,
+  ConnectionsLimit: 0,
+  ConnTrackerLimit: 0,
+  ConnTrackerLimitAuto: true,
+  SessionSave: 15,
+  SeedForever: false,
+  ShareRatioLimit: 200,
+  SeedTimeRatioLimit: 700,
+  SeedTimeLimit: 86400,
+  DisableUpload: false,
+  DisableLSD: false,
+  DisableDHT: false,
+  DisableTCP: false,
+  DisableUTP: false,
+  DisableUPNP: false,
+  DisableNATPMP: false,
+  EncryptionPolicy: 0,
+  ListenPortMin: 6891,
+  ListenPortMax: 6899,
+  ListenInterfaces: "",
+  ListenAutoDetectIP: true,
+  ListenAutoDetectPort: true,
+  OutgoingInterfaces: "",
+  TunedStorage: true,
+  DiskCacheSize: 12582912,
+  UseLibtorrentConfig: true,
+  UseLibtorrentLogging: false,
+  UseLibtorrentDeadlines: false,
+  UseLibtorrentPauseResume: false,
+  LibtorrentProfile: 0,
+  MagnetResolveTimeout: 60,
+  AddExtraTrackers: 1,
+  RemoveOriginalTrackers: false,
+  ModifyTrackersStrategy: 0,
+  Scrobble: false,
+  TrackerProvider: "trakt",
+  TrackerCredentials: map[string]*config.TrackerCredentials{
+    "mdblist": &config.TrackerCredentials{
+      Token: "",
+      RefreshToken: "",
+      TokenExpiry: 0,
+      Username: "",
+    },
+    "scrob": &config.TrackerCredentials{
+      Token: "",
+      RefreshToken: "",
+      TokenExpiry: 0,
+      Username: "",
+    },
+    "simkl": &config.TrackerCredentials{
+      Token: "",
+      RefreshToken: "",
+      TokenExpiry: 0,
+      Username: "",
+    },
+    "trakt": &config.TrackerCredentials{
+      Token: "",
+      RefreshToken: "",
+      TokenExpiry: 0,
+      Username: "",
+    },
+  },
+  MDBListAPIKey: "",
+  ScrobURL: "",
+  ScrobAPIKey: "",
+  TraktAuthorized: false,
+  TraktUsername: "",
+  TraktToken: "",
+  TraktRefreshToken: "",
+  TraktTokenExpiry: 0,
+  TraktSyncEnabled: true,
+  TraktSyncPlaybackEnabled: true,
+  TraktSyncFrequencyMin: 5,
+  TraktSyncCollections: true,
+  TraktSyncWatchlist: true,
+  TraktSyncUserlists: true,
+  TraktSyncUserlistsIDs: "",
+  TraktSyncPlaybackProgress: true,
+  TraktSyncHidden: true,
+  TraktSyncWatched: true,
+  TraktSyncWatchedBack: true,
+  TraktSyncAddedMovies: true,
+  TraktSyncAddedMoviesLocation: 0,
+  TraktSyncAddedMoviesList: 0,
+  TraktSyncAddedShows: true,
+  TraktSyncAddedShowsLocation: 0,
+  TraktSyncAddedShowsList: 0,
+  TraktSyncRemovedMovies: true,
+  TraktSyncRemovedMoviesBack: true,
+  TraktSyncRemovedMoviesLocation: 0,
+  TraktSyncRemovedMoviesList: 0,
+  TraktSyncRemovedShows: true,
+  TraktSyncRemovedShowsBack: true,
+  TraktSyncRemovedShowsLocation: 0,
+  TraktSyncRemovedShowsList: 0,
+  TraktProgressHideUnaired: true,
+  TraktProgressSort: 0,
+  TraktProgressDateFormat: "yyyy-mm-dd",
+  TraktProgressColorDate: "yellow",
+  TraktProgressColorShow: "none",
+  TraktProgressColorEpisode: "skyblue",
+  TraktProgressColorUnaired: "deeppink",
+  TraktCalendarsHideWatched: false,
+  TraktCalendarsDateFormat: "yyyy-mm-dd",
+  TraktCalendarsColorDate: "yellow",
+  TraktCalendarsColorShow: "none",
+  TraktCalendarsColorEpisode: "skyblue",
+  TraktCalendarsColorUnaired: "deeppink",
+  TraktUseLowestReleaseDate: true,
+  UpdateFrequency: 6,
+  UpdateDelay: 300,
+  UpdateAutoScan: false,
+  PlayResumeAction: 1,
+  PlayResumeBack: 0,
+  TMDBApiKey: "",
+  TMDBShowUseProdCompanyAsStudio: false,
+  TMDBImagesQuality: 1,
+  OSDBToken: "",
+  OSDBTokenExpiry: 0,
+  OSDBUser: "",
+  OSDBPass: "",
+  OSDBLanguage: "es",
+  OSDBAutoLanguage: true,
+  OSDBAutoLoad: false,
+  OSDBAutoLoadCount: 1,
+  OSDBAutoLoadDelete: true,
+  OSDBAutoLoadSkipExists: true,
+  OSDBIncludedEnabled: true,
+  OSDBIncludedSkipExists: true,
+  SortingModeMovies: 2,
+  SortingModeShows: 2,
+  ResolutionPreferenceMovies: 0,
+  ResolutionPreferenceShows: 0,
+  PercentageAdditionalSeeders: 25,
+  CustomProviderTimeoutEnabled: false,
+  CustomProviderTimeout: 30,
+  ProviderUseLowestReleaseDate: true,
+  ProvidersSource: 0,
+  InternalDNSEnabled: false,
+  InternalDNSSkipIPv6: true,
+  InternalDNSServer: "Cloudflare + Google + Quad9 + OpenNameServer.org",
+  InternalDNSServerCustom: "",
+  InternalDNSOpenNICUse: false,
+  InternalDNSOpenNICRegular: false,
+  InternalProxyEnabled: false,
+  InternalProxyAppRequests: true,
+  InternalProxyLogging: false,
+  InternalProxyLoggingBody: false,
+  ProxyURL: "",
+  ProxyType: 1,
+  ProxyEnabled: false,
+  ProxyHost: "",
+  ProxyPort: 1080,
+  ProxyLogin: "",
+  ProxyPassword: "",
+  ProxyUseHTTP: true,
+  ProxyUseTracker: true,
+  ProxyUseDownload: true,
+  ProxyForce: false,
+  AntizapretEnabled: false,
+  AntizapretPacUrl: "https://p.thenewone.lol:8443/proxy.pac",
+  CompletedMove: false,
+  CompletedMoviesPath: "",
+  CompletedShowsPath: "",
+  CompletedRename: false,
+  LocalOnlyClient: false,
+  LogLevel: 2,
+  ServerMode: true,
+}
+INFO  main         ▶ main             [0mAddon: plugin.video.elementum v0.1.120
+INFO  bittorrent   ▶ configure        [0mConfiguring client...
+INFO  bittorrent   ▶ configure        [0mApplying session settings...
+INFO  bittorrent   ▶ configure        [0mUserAgent: Elementum/0.1.120, PeerID: -LT1100-
+INFO  bittorrent   ▶ configure        [0mApplying encryption settings...
+INFO  bittorrent   ▶ configure        [0mDownloadStorage: Memory
+[33mWARN  ip           ▶ LocalIPs         [0mCannot get list of interfaces: route ip+net: netlinkrib: permission denied
+INFO  bittorrent   ▶ configure        [0mLibtorrent listen_interfaces set to: 0.0.0.0:6897
+INFO  bittorrent   ▶ func1            [0mService started in 15.478417ms
+INFO  bittorrent   ▶ onAlertsConsumer  [0mConsuming alerts...
+INFO  tmdb         ▶ CheckAPIKey      [0mChecking TMDB API key...
+INFO  bittorrent   ▶ 1                [0mStarting LSD...
+INFO  bittorrent   ▶ 1                [0mStarting DHT...
+INFO  bittorrent   ▶ 1                [0mStarting UPNP...
+[33mWARN  ip           ▶ LocalIPs         [0mCannot get list of interfaces: route ip+net: netlinkrib: permission denied
+INFO  bittorrent   ▶ func1            [0mLibtorrent listen_interfaces set to: 
+[33mWARN  bittorrent   ▶ logAlerts        [0mlisten_succeeded_alert: successfully listening on [TCP] 0.0.0.0:32793
+[33mWARN  bittorrent   ▶ logAlerts        [0mlisten_succeeded_alert: successfully listening on [TCP] [::]:32793
+[33mWARN  bittorrent   ▶ logAlerts        [0mlisten_succeeded_alert: successfully listening on [UDP] 0.0.0.0:32793
+INFO  main         ▶ main             [0mPrepared in 310.458082ms
+INFO  main         ▶ main             [0mStarting HTTP server at :65220
+INFO  database     ▶ CreateBackup     [0mSkipping backup due to newer modification date of /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/storm-backup.db
+INFO  database     ▶ CreateBackup     [0mSkipping backup due to newer modification date of /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.elementum/cache-backup.db
+[32mNOTI  bittorrent   ▶ logAlerts        [0mexternal_ip_alert: external IP received 186.XX.XX.XX
+INFO  bittorrent   ▶ loadTorrentFiles  [0mLoading torrents from: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum
+[32mNOTI  tmdb         ▶ CheckAPIKey-range1  [0mTMDB API key check passed, using key 29a551a ...
+INFO  main         ▶ func8            [0mUpdating Kodi add-on repositories... 
+INFO  library      ▶ updateLibraryShows  [0mLibrary updated in 81.583µs
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "magnet:?xt=urn:btih:1e3177ffa904d9db06f652083676cc749376a358&dn=Avengers.Infinity.War.2018.1080P-Dual-Lat&xl=3387602309&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "movie",
+  KodiID: 0,
+  TMDBId: 299536,
+  ShowID: 0,
+  Season: 0,
+  Episode: 0,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"magnet:?xt=urn:btih:1e3177ffa904d9db06f652083676cc749376a358&dn=Avengers.Infinity.War.2018.1080P-Dual-Lat&xl=3387602309&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 0, 8, 523974119, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Avengers.Infinity.War.2018.1080P-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: magnet:?xt=urn:btih:1e3177ffa904d9db06f652083676cc749376a358&dn=Avengers.Infinity.War.2018.1080P-Dual-Lat&xl=3387602309&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ WaitForMetadata  [0mWaiting for information fetched for torrent: 1e3177ffa904d9db06f652083676cc749376a358
+INFO  bittorrent   ▶ WaitForMetadata  [0mInformation fetched for torrent: 1e3177ffa904d9db06f652083676cc749376a358
+[32mNOTI  bittorrent   ▶ logAlerts        [0mmetadata_received_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat metadata successfully received
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat checked
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv (3.4 GB / 3.4 GB). Desired: 21 MB. Pieces: 0-6 + 806-807, PieceLength: 4.2 MB, Pre: 29 MB, Post: 7.0 MB, WithOffset: 0 / 3380608761 (263)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 16 kB / 0 B, Con: 6/8 + 2/44, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:5, 807:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 16 kB / 0 B, Con: 6/8 + 2/44, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:5, 807:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 2%, Sp: 91 kB / 0 B, Con: 6/8 + 1/44, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:18, 807:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 4%, Sp: 208 kB / 0 B, Con: 6/8 + 1/44, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:37, 807:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 7%, Sp: 368 kB / 0 B, Con: 6/33 + 3/116, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:69, 807:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 12%, Sp: 604 kB / 0 B, Con: 7/33 + 4/125, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:95, 807:12]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 18%, Sp: 727 kB / 0 B, Con: 8/33 + 3/124, Pi: [0:8, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 806:100, 807:58]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 28%, Sp: 1.1 MB / 1.1 kB, Con: 8/33 + 3/124, Pi: [0:80, 1:1, 2:0, 3:0, 4:0, 5:0, 6:0, 806:100, 807:70]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 50%, Sp: 1.9 MB / 21 kB, Con: 7/33 + 5/124, Pi: [0:97, 1:92, 2:59, 3:0, 4:3, 5:0, 6:0, 806:100, 807:98]
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 79%, Sp: 3.4 MB / 146 kB, Con: 7/33 + 5/124, Pi: [0:100, 1:100, 2:100, 3:57, 4:96, 5:55, 6:9, 806:100, 807:100]
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 5.0 MB / 597 kB, Con: 7/33 + 6/124, Pi: [0:100, 1:100, 2:100, 3:100, 4:100, 5:100, 6:93, 806:100, 807:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 4.6 MB / 869 kB, Con: 7/33 + 6/124, Pi: [0:100, 1:100, 2:100, 3:100, 4:100, 5:100, 6:100, 806:100, 807:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{0:1, 1:1, 2:1, 3:1, 4:1, 5:1, 6:1, 806:1, 807:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:00:22 | 302 | 14.001643364s |    139 B |       127.0.0.1 | GET      "/play?uri=magnet%3A%3Fxt%3Durn%3Abtih%3A1e3177ffa904d9db06f652083676cc749376a358%26dn%3DAvengers.Infinity.War.2018.1080P-Dual-Lat%26xl%3D3387602309%26tr%3Dudp%253A%252F%252Ftracker.openbittorrent.com%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.opentrackr.org%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.demonii.com%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fexplodie.org%253A6969%252Fannounce%26tr%3Dwss%253A%252F%252Fwstracker.online%26tr%3Dhttp%253A%252F%252Fshare.camoe.cn%253A8080%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.torrent.eu.org%253A451%252Fannounce%26tr%3Dhttp%253A%252F%252Ft.nyaatracker.com%252F%253A80announce%26tr%3Dudp%253A%252F%252Fthetracker.org%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Fbt.xxx-tracker.com%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.vanitycore.co%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.tfile.me%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.tiny-vps.com%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.telecom.by%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.electro-torrent.pl%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.justseed.it%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.leechers-paradise.org%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.coppersurfer.tk%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.stealth.si%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.mgts.by%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cypherpunks.ru%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cyberia.is%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fretracker.lanta-net.ru%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.internetwarriors.net%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.swateam.org.uk%253A2710%252Fannounce&tmdb=299536&type=movie&doresume=false"
+[GIN] 2026/12/21 - 16:00:22 | 200 |   83.383916ms |    47 kB |       127.0.0.1 | GET      "/movie/299536/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822617001315 as 4.2 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822687254565 as 4.2 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822716566398 as 142 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822754536731 as 142 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822754536731 as 71 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868823083159563 as 71 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868822754536731 as 47 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868823083159563 as 95 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 3387470974... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868823184961646 as 142 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 5838... with 0
+INFO  bittorrent   ▶ kodiPlayback     [0mPlayback loop
+INFO  bittorrent   ▶ kodiPlayback     [0mGot playback: 0.000000s / 0.000000s
+INFO  api          ▶ func1            [0mOnPlay. Resume check. Resume: (*uid.Resume)(nil), StoredResume: &uid.Resume{Position:0, Total:0}
+INFO  api          ▶ 2                [0mOnPlay. Seeking to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+[33mWARN  bittorrent   ▶ logAlerts        [0mperformance_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat: performance warning: max outstanding piece requests reached
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868823184961646 as 71 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868844512304732 as 71 MB
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 0
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 0 finished in 3.852705652s
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868823184961646 as 47 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868844512304732 as 95 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 3387470974... with 0
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 807
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 807 finished in 2.801955239s
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868851264913789 as 142 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 11142021... with 0
+INFO  bittorrent   ▶ Open             [0mOpening /Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Avengers.Infinity.War.2018.1080P-Dual-Lat/Avengers.Infinity.War.2018.1080P-Dual-Lat.mkv belongs to torrent Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868851264913789 as 71 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797868851291256872 as 71 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 12596776... with 0
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 3
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 3
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 3 finished in 2.102555242s
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 3 finished in 2.451708741s
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ playbackEnded    [0mStopped playback
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Avengers.Infinity.War.2018.1080P-Dual-Lat
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting fast resume data at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/1e3177ffa904d9db06f652083676cc749376a358.fastresume
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Avengers.Infinity.War.2018.1080P-Dual-Lat removed
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.1e3177ffa904d9db06f652083676cc749376a358.memory
+INFO  bittorrent   ▶ func1            [0mRemoved Avengers.Infinity.War.2018.1080P-Dual-Lat from database
+INFO  bittorrent   ▶ UpdateWatched    [0mCurrently at 0.198873%, KodiID: 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "magnet:?xt=urn:btih:d0946c1f720f479877d4955973ca6b0f1250f787&dn=Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "movie",
+  KodiID: 0,
+  TMDBId: 1234821,
+  ShowID: 0,
+  Season: 0,
+  Episode: 0,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"magnet:?xt=urn:btih:d0946c1f720f479877d4955973ca6b0f1250f787&dn=Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 7, 38, 909968817, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: magnet:?xt=urn:btih:d0946c1f720f479877d4955973ca6b0f1250f787&dn=Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ WaitForMetadata  [0mWaiting for information fetched for torrent: d0946c1f720f479877d4955973ca6b0f1250f787
+INFO  bittorrent   ▶ WaitForMetadata  [0mInformation fetched for torrent: d0946c1f720f479877d4955973ca6b0f1250f787
+[32mNOTI  bittorrent   ▶ logAlerts        [0mmetadata_received_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 metadata successfully received
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 checked
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 (2.6 GB / 2.6 GB). Desired: 21 MB. Pieces: 0-4 + 609-610, PieceLength: 4.2 MB, Pre: 21 MB, Post: 7.3 MB, WithOffset: 0 / 2554331136 (0)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 3/19 + 2/34, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 609:0, 610:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 3/19 + 2/34, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 609:1, 610:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 4.8 kB / 0 B, Con: 3/19 + 0/34, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 609:4, 610:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 1%, Sp: 40 kB / 0 B, Con: 3/19 + 0/34, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 609:10, 610:0]
+INFO  bittorrent   ▶ bufferDialog     [0mUser cancelled the buffering
+[31mERRO  bittorrent   ▶ playerLoop       [0mError buffering: &errors.errorString{s:"User cancelled the buffering"}
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.d0946c1f720f479877d4955973ca6b0f1250f787.memory
+INFO  bittorrent   ▶ func1            [0mRemoved Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 from database
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Jurassic.world.rebirth.2025.1080p-dual-Lat.mp4 removed
+[GIN] 2026/12/21 - 16:07:44 | 200 |  5.464808646s |    18 EB |       127.0.0.1 | GET      "/play?uri=magnet%3A%3Fxt%3Durn%3Abtih%3Ad0946c1f720f479877d4955973ca6b0f1250f787%26dn%3DJurassic.world.rebirth.2025.1080p-dual-Lat.mp4%26tr%3Dudp%253A%252F%252Ftracker.openbittorrent.com%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.opentrackr.org%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.demonii.com%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fexplodie.org%253A6969%252Fannounce%26tr%3Dwss%253A%252F%252Fwstracker.online%26tr%3Dhttp%253A%252F%252Fshare.camoe.cn%253A8080%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.torrent.eu.org%253A451%252Fannounce%26tr%3Dhttp%253A%252F%252Ft.nyaatracker.com%252F%253A80announce%26tr%3Dudp%253A%252F%252Fthetracker.org%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Fbt.xxx-tracker.com%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.vanitycore.co%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.tfile.me%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.tiny-vps.com%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.telecom.by%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.electro-torrent.pl%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.justseed.it%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.leechers-paradise.org%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.coppersurfer.tk%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.stealth.si%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.mgts.by%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cypherpunks.ru%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cyberia.is%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fretracker.lanta-net.ru%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.internetwarriors.net%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.swateam.org.uk%253A2710%252Fannounce&tmdb=1234821&type=movie&doresume=false"
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "magnet:?xt=urn:btih:c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e&dn=Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat&xl=11080083953&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "movie",
+  KodiID: 0,
+  TMDBId: 1234821,
+  ShowID: 0,
+  Season: 0,
+  Episode: 0,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"magnet:?xt=urn:btih:c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e&dn=Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat&xl=11080083953&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 8, 22, 24417903, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: magnet:?xt=urn:btih:c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e&dn=Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat&xl=11080083953&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ WaitForMetadata  [0mWaiting for information fetched for torrent: c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e
+[32mNOTI  bittorrent   ▶ logAlerts        [0mmetadata_received_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat metadata successfully received
+INFO  bittorrent   ▶ WaitForMetadata  [0mInformation fetched for torrent: c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat.mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat checked
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat/Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat.mkv (11 GB / 11 GB). Desired: 21 MB. Pieces: 0-9 + 5281-5283, PieceLength: 2.1 MB, Pre: 21 MB, Post: 5.0 MB, WithOffset: 0 / 11075059712 (0)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  database     ▶ AddTorrentLink   [0mUpdate torrent info, old d0946c1f720f479877d4955973ca6b0f1250f787, new c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 2/12 + 0/15, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 5281:0, 5282:0, 5283:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 2/12 + 0/15, Pi: [0:0, 1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 5281:2, 5282:0, 5283:0]
+INFO  bittorrent   ▶ bufferDialog     [0mUser cancelled the buffering
+[31mERRO  bittorrent   ▶ playerLoop       [0mError buffering: &errors.errorString{s:"User cancelled the buffering"}
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.c20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e.memory
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat removed
+INFO  bittorrent   ▶ func1            [0mRemoved Jurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat from database
+[GIN] 2026/12/21 - 16:08:27 | 200 |  5.669713645s |    18 EB |       127.0.0.1 | GET      "/play?uri=magnet%3A%3Fxt%3Durn%3Abtih%3Ac20c4ca8d8b6ddb4efb897e8db6d4a4b4ecc420e%26dn%3DJurassic.World.Renace.2025.WEB-DL.1080p-Dual-Lat%26xl%3D11080083953%26tr%3Dudp%253A%252F%252Ftracker.openbittorrent.com%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.opentrackr.org%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.demonii.com%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fexplodie.org%253A6969%252Fannounce%26tr%3Dwss%253A%252F%252Fwstracker.online%26tr%3Dhttp%253A%252F%252Fshare.camoe.cn%253A8080%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.torrent.eu.org%253A451%252Fannounce%26tr%3Dhttp%253A%252F%252Ft.nyaatracker.com%252F%253A80announce%26tr%3Dudp%253A%252F%252Fthetracker.org%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Fbt.xxx-tracker.com%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.vanitycore.co%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.tfile.me%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.tiny-vps.com%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.telecom.by%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.electro-torrent.pl%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.justseed.it%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.leechers-paradise.org%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.coppersurfer.tk%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.stealth.si%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.mgts.by%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cypherpunks.ru%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cyberia.is%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fretracker.lanta-net.ru%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.internetwarriors.net%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.swateam.org.uk%253A2710%252Fannounce&tmdb=1234821&type=movie&doresume=false"
+[33mWARN  api          ▶ func1            [0mOnPlay. No active player found
+[33mWARN  api          ▶ func1            [0mOnPlay. No active player found
+[33mWARN  api          ▶ func1            [0mOnPlay. No active player found
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "",
+  KodiID: 0,
+  TMDBId: 0,
+  ShowID: 0,
+  Season: 0,
+  Episode: 0,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 25, 27, 533115491, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: magnet:?xt=urn:btih:6d826aae7d5df82b8ee7e8ba588cb32885e3533c&xt=urn:btmh:1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290&dn=Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cypherpunks.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.justseed.it%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%3A80%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt.xxx-tracker.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fthetracker.org%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2F%3A80announce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=wss%3A%2F%2Fwstracker.online&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ WaitForMetadata  [0mWaiting for information fetched for torrent: 6d826aae7d5df82b8ee7e8ba588cb32885e3533c
+INFO  bittorrent   ▶ WaitForMetadata  [0mInformation fetched for torrent: 6d826aae7d5df82b8ee7e8ba588cb32885e3533c
+[32mNOTI  bittorrent   ▶ logAlerts        [0mmetadata_received_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat metadata successfully received
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat checked
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv (1.7 GB / 1.7 GB). Desired: 21 MB. Pieces: 1-40 + 3327-3336, PieceLength: 524 kB, Pre: 21 MB, Post: 5.2 MB, WithOffset: 0 / 1743781888 (524288)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 8.1 kB / 0 B, Con: 1/5 + 1/20, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:28, 3328:0, 3329:0, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 8.1 kB / 0 B, Con: 1/5 + 1/20, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:28, 3328:0, 3329:0, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 28 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:28, 3328:0, 3329:0, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 1%, Sp: 22 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:50, 3328:0, 3329:0, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 2%, Sp: 54 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:100, 3328:12, 3329:0, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 4%, Sp: 138 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:100, 3328:100, 3329:37, 3330:0, 3331:0, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 8%, Sp: 261 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0, 11:0, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:100, 3328:100, 3329:100, 3330:100, 3331:31, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 13%, Sp: 431 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:100, 6:0, 7:0, 8:0, 9:0, 10:0, 11:84, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:0, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:0, 39:0, 40:0, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 18%, Sp: 582 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:100, 6:0, 7:0, 8:0, 9:0, 10:100, 11:100, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:0, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:100, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:0, 37:0, 38:46, 39:0, 40:0, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 27%, Sp: 849 kB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:100, 6:100, 7:100, 8:0, 9:0, 10:100, 11:100, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:100, 20:0, 21:0, 22:0, 23:0, 24:0, 25:0, 26:0, 27:0, 28:0, 29:100, 30:0, 31:0, 32:0, 33:0, 34:0, 35:0, 36:50, 37:0, 38:100, 39:0, 40:0, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 36%, Sp: 1.1 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:100, 6:100, 7:100, 8:0, 9:0, 10:100, 11:100, 12:0, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:100, 20:0, 21:0, 22:100, 23:0, 24:0, 25:0, 26:15, 27:100, 28:0, 29:100, 30:0, 31:100, 32:100, 33:0, 34:0, 35:0, 36:100, 37:0, 38:100, 39:0, 40:0, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:0, 3333:0, 3334:0, 3335:0, 3336:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 48%, Sp: 1.4 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:0, 4:0, 5:100, 6:100, 7:100, 8:0, 9:0, 10:100, 11:100, 12:100, 13:0, 14:0, 15:0, 16:0, 17:0, 18:0, 19:100, 20:0, 21:100, 22:100, 23:0, 24:0, 25:0, 26:100, 27:100, 28:100, 29:100, 30:0, 31:100, 32:100, 33:0, 34:0, 35:0, 36:100, 37:0, 38:100, 39:0, 40:37, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:0, 3333:0, 3334:100, 3335:0, 3336:96]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 60%, Sp: 1.7 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:0, 2:0, 3:100, 4:0, 5:100, 6:100, 7:100, 8:0, 9:0, 10:100, 11:100, 12:100, 13:0, 14:100, 15:0, 16:0, 17:0, 18:0, 19:100, 20:0, 21:100, 22:100, 23:100, 24:0, 25:0, 26:100, 27:100, 28:100, 29:100, 30:0, 31:100, 32:100, 33:0, 34:0, 35:0, 36:100, 37:100, 38:100, 39:0, 40:100, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:100, 3333:0, 3334:100, 3335:0, 3336:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 74%, Sp: 2.0 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:100, 2:100, 3:100, 4:100, 5:100, 6:100, 7:100, 8:0, 9:0, 10:100, 11:100, 12:100, 13:0, 14:100, 15:0, 16:100, 17:0, 18:0, 19:100, 20:0, 21:100, 22:100, 23:100, 24:0, 25:100, 26:100, 27:100, 28:100, 29:100, 30:0, 31:100, 32:100, 33:100, 34:0, 35:100, 36:100, 37:100, 38:100, 39:0, 40:100, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:100, 3333:3, 3334:100, 3335:34, 3336:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 89%, Sp: 2.4 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:100, 2:100, 3:100, 4:100, 5:100, 6:100, 7:100, 8:100, 9:0, 10:100, 11:100, 12:100, 13:0, 14:100, 15:0, 16:100, 17:100, 18:100, 19:100, 20:100, 21:100, 22:100, 23:100, 24:0, 25:100, 26:100, 27:100, 28:100, 29:100, 30:0, 31:100, 32:100, 33:100, 34:100, 35:100, 36:100, 37:100, 38:100, 39:100, 40:100, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:100, 3333:100, 3334:100, 3335:96, 3336:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 2.7 MB / 0 B, Con: 1/5 + 1/22, Pi: [1:100, 2:100, 3:100, 4:100, 5:100, 6:100, 7:100, 8:100, 9:100, 10:100, 11:100, 12:100, 13:100, 14:100, 15:100, 16:100, 17:100, 18:100, 19:100, 20:100, 21:100, 22:100, 23:100, 24:100, 25:100, 26:100, 27:100, 28:100, 29:100, 30:100, 31:100, 32:100, 33:100, 34:100, 35:100, 36:100, 37:100, 38:100, 39:100, 40:100, 3327:100, 3328:100, 3329:100, 3330:100, 3331:100, 3332:100, 3333:100, 3334:100, 3335:100, 3336:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{1:1, 2:1, 3:1, 4:1, 5:1, 6:1, 7:1, 8:1, 9:1, 10:1, 11:1, 12:1, 13:1, 14:1, 15:1, 16:1, 17:1, 18:1, 19:1, 20:1, 21:1, 22:1, 23:1, 24:1, 25:1, 26:1, 27:1, 28:1, 29:1, 30:1, 31:1, 32:1, 33:1, 34:1, 35:1, 36:1, 37:1, 38:1, 39:1, 40:1, 3327:1, 3328:1, 3329:1, 3330:1, 3331:1, 3332:1, 3333:1, 3334:1, 3335:1, 3336:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:26:20 | 302 |  52.51356805s |    163 B |       127.0.0.1 | GET      "/play?uri=magnet%3A%3Fxt%3Durn%3Abtih%3A6d826aae7d5df82b8ee7e8ba588cb32885e3533c%26xt%3Durn%3Abtmh%3A1220bdc5740592ebf21609b2381ae2ae78a44c5d4b5a8d2fa233afadc45623110290%26dn%3DDexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat%26tr%3Dudp%253A%252F%252Ftracker.tiny-vps.com%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.swateam.org.uk%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.internetwarriors.net%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Fretracker.lanta-net.ru%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cyberia.is%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.cypherpunks.ru%253A6969%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.mgts.by%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.stealth.si%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.coppersurfer.tk%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.leechers-paradise.org%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.justseed.it%253A1337%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.electro-torrent.pl%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Fretracker.telecom.by%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.openbittorrent.com%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Ftracker.tfile.me%253A80%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.vanitycore.co%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fbt.xxx-tracker.com%253A2710%252Fannounce%26tr%3Dudp%253A%252F%252Fthetracker.org%253A80%252Fannounce%26tr%3Dhttp%253A%252F%252Ft.nyaatracker.com%252F%253A80announce%26tr%3Dudp%253A%252F%252Ftracker.torrent.eu.org%253A451%252Fannounce%26tr%3Dhttp%253A%252F%252Fshare.camoe.cn%253A8080%252Fannounce%26tr%3Dwss%253A%252F%252Fwstracker.online%26tr%3Dudp%253A%252F%252Fexplodie.org%253A6969%252Fannounce%26tr%3Dudp%253A%252F%252Fopen.demonii.com%253A1337%252Fannounce%26tr%3Dudp%253A%252F%252Ftracker.opentrackr.org%253A1337%252Fannounce&doresume=false"
+[GIN] 2026/12/21 - 16:26:20 | 200 |   80.807333ms |   1.4 kB |       127.0.0.1 | GET      "/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380184909790 as 524 kB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380635372872 as 524 kB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380648591038 as 149 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380677740288 as 149 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380677740288 as 74 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380702446955 as 74 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380677740288 as 49 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380702446955 as 100 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 1748176013... with 0
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 3335
+INFO  bittorrent   ▶ kodiPlayback     [0mPlayback loop
+INFO  bittorrent   ▶ kodiPlayback     [0mGot playback: 0.000000s / 0.000000s
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 3335 finished in 1.751486993s
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870380677740288 as 149 MB
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat/Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat.mkv belongs to torrent Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870382983757529 as 149 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 102298... with 0
+[33mWARN  bittorrent   ▶ processUpNextQuery  [0mCannot prepare current UpNext item: No candidates left
+INFO  api          ▶ func1            [0mOnPlay. Resume check. Resume: (*uid.Resume)(nil), StoredResume: &uid.Resume{Position:0, Total:0}
+INFO  api          ▶ 2                [0mOnPlay. Seeking to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 43
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 43 finished in 1.767590827s
+[33mWARN  bittorrent   ▶ waitForPiece     [0mWaiting for piece 47
+[33mWARN  bittorrent   ▶ func1            [0mWaiting for piece 47 finished in 1.052183412s
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ playbackEnded    [0mStopped playback
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat
+INFO  bittorrent   ▶ UpdateWatched    [0mCurrently at 0.987492%, KodiID: 0
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting fast resume data at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/6d826aae7d5df82b8ee7e8ba588cb32885e3533c.fastresume
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.6d826aae7d5df82b8ee7e8ba588cb32885e3533c.memory
+INFO  bittorrent   ▶ func1            [0mRemoved Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat from database
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Dexter.Resurreccion.S01E01.2025.WEB-DL.1080p-Dual-Lat removed
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "magnet:?xt=urn:btih:5628569c5b085899d2433da4b5ea95b5a95e1cdd",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "tv",
+  KodiID: 0,
+  TMDBId: 259909,
+  ShowID: 259909,
+  Season: 1,
+  Episode: 1,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: true,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"magnet:?xt=urn:btih:5628569c5b085899d2433da4b5ea95b5a95e1cdd", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 28, 56, 426408361, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: 5628569c5b085899d2433da4b5ea95b5a95e1cdd
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: 5628569c5b085899d2433da4b5ea95b5a95e1cdd resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: magnet:?xt=urn:btih:5628569c5b085899d2433da4b5ea95b5a95e1cdd
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ WaitForMetadata  [0mWaiting for information fetched for torrent: 5628569c5b085899d2433da4b5ea95b5a95e1cdd
+[32mNOTI  bittorrent   ▶ logAlerts        [0mmetadata_received_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) metadata successfully received
+INFO  bittorrent   ▶ WaitForMetadata  [0mInformation fetched for torrent: 5628569c5b085899d2433da4b5ea95b5a95e1cdd
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) checked
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ GetCandidateFiles  [0mThere are 10 candidate files
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ AdjustMemorySize  [0mAdjusting memory size to 168 MB!
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv (1.8 GB / 18 GB). Desired: 21 MB. Pieces: 706-710 + 925-926, PieceLength: 8.4 MB, Pre: 42 MB, Post: 17 MB, WithOffset: 0 / 1832320037 (5927142363)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 6/528 + 0/1452, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 6/528 + 0/1479, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 1.8 kB / 0 B, Con: 6/528 + 0/1484, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 20 kB / 0 B, Con: 6/528 + 0/1484, Pi: [706:2, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 34 kB / 0 B, Con: 6/528 + 1/1490, Pi: [706:3, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 48 kB / 0 B, Con: 6/528 + 1/1490, Pi: [706:4, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 56 kB / 0 B, Con: 6/528 + 1/1490, Pi: [706:5, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 65 kB / 0 B, Con: 6/528 + 4/1490, Pi: [706:6, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 1%, Sp: 70 kB / 0 B, Con: 6/528 + 4/1490, Pi: [706:8, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 2%, Sp: 119 kB / 0 B, Con: 6/528 + 6/1489, Pi: [706:15, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 3%, Sp: 246 kB / 0 B, Con: 6/528 + 7/1436, Pi: [706:24, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 4%, Sp: 346 kB / 0 B, Con: 8/528 + 6/1435, Pi: [706:32, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 5%, Sp: 379 kB / 0 B, Con: 7/528 + 6/1435, Pi: [706:38, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 6%, Sp: 430 kB / 0 B, Con: 7/528 + 6/1435, Pi: [706:44, 707:3, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 8%, Sp: 519 kB / 0 B, Con: 22/528 + 8/1435, Pi: [706:51, 707:6, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 9%, Sp: 551 kB / 0 B, Con: 31/528 + 6/1435, Pi: [706:59, 707:7, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 13%, Sp: 724 kB / 0 B, Con: 30/528 + 7/1437, Pi: [706:74, 707:16, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 21%, Sp: 1.2 MB / 0 B, Con: 32/528 + 8/1439, Pi: [706:95, 707:52, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 27%, Sp: 1.9 MB / 0 B, Con: 34/528 + 9/1440, Pi: [706:99, 707:76, 708:0, 709:0, 710:15, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 33%, Sp: 2.3 MB / 0 B, Con: 36/528 + 8/1433, Pi: [706:100, 707:78, 708:1, 709:0, 710:54, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 39%, Sp: 2.5 MB / 4.1 kB, Con: 36/528 + 9/1443, Pi: [706:100, 707:79, 708:33, 709:0, 710:66, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 45%, Sp: 2.7 MB / 12 kB, Con: 39/528 + 9/1440, Pi: [706:100, 707:79, 708:65, 709:5, 710:69, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 53%, Sp: 3.0 MB / 9.8 kB, Con: 40/528 + 9/1440, Pi: [706:100, 707:79, 708:83, 709:36, 710:71, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 60%, Sp: 3.2 MB / 7.8 kB, Con: 41/528 + 10/1440, Pi: [706:100, 707:80, 708:83, 709:83, 710:73, 925:3, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 67%, Sp: 3.5 MB / 6.3 kB, Con: 41/528 + 10/1440, Pi: [706:100, 707:80, 708:83, 709:98, 710:74, 925:38, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 77%, Sp: 3.7 MB / 5.0 kB, Con: 41/528 + 13/1440, Pi: [706:100, 707:80, 708:85, 709:99, 710:74, 925:87, 926:12]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 87%, Sp: 4.2 MB / 4.0 kB, Con: 42/528 + 15/1441, Pi: [706:100, 707:80, 708:87, 709:100, 710:74, 925:99, 926:69]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 90%, Sp: 4.1 MB / 3.2 kB, Con: 42/528 + 15/1441, Pi: [706:100, 707:80, 708:89, 709:100, 710:74, 925:99, 926:88]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 92%, Sp: 3.6 MB / 2.6 kB, Con: 42/528 + 16/1441, Pi: [706:100, 707:82, 708:91, 709:100, 710:75, 925:100, 926:99]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 93%, Sp: 3.0 MB / 2.1 kB, Con: 46/528 + 18/1441, Pi: [706:100, 707:83, 708:93, 709:100, 710:77, 925:100, 926:99]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 94%, Sp: 2.6 MB / 1.6 kB, Con: 48/528 + 17/1396, Pi: [706:100, 707:85, 708:95, 709:100, 710:79, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 95%, Sp: 2.2 MB / 4.2 kB, Con: 48/528 + 17/1404, Pi: [706:100, 707:87, 708:97, 709:100, 710:82, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 96%, Sp: 1.9 MB / 8.6 kB, Con: 50/528 + 18/1403, Pi: [706:100, 707:90, 708:99, 709:100, 710:85, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 97%, Sp: 1.7 MB / 22 kB, Con: 51/528 + 17/1402, Pi: [706:100, 707:93, 708:100, 709:100, 710:89, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 98%, Sp: 1.5 MB / 34 kB, Con: 52/528 + 17/1401, Pi: [706:100, 707:97, 708:100, 709:100, 710:94, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 1.4 MB / 27 kB, Con: 52/528 + 17/1401, Pi: [706:100, 707:99, 708:100, 709:100, 710:98, 925:100, 926:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 1.3 MB / 31 kB, Con: 52/528 + 16/1400, Pi: [706:100, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{706:1, 707:1, 708:1, 709:1, 710:1, 925:1, 926:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:29:39 | 302 | 42.783217587s |    292 B |       127.0.0.1 | GET      "/play?uri=magnet%3A%3Fxt%3Durn%3Abtih%3A5628569c5b085899d2433da4b5ea95b5a95e1cdd&type=tv&tmdb=259909&show=259909&season=1&episode=1&skip_file_dialog=true&resolution_token=8a6956d2517c4af09472af22d4be6812&doresume=false"
+[GIN] 2026/12/21 - 16:29:39 | 200 |  227.596415ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/1/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579511361363 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579561194530 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579629586029 as 151 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579654735529 as 151 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579654735529 as 75 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579707185529 as 75 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579654735529 as 50 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579707185529 as 101 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 1839880900... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579654735529 as 151 MB
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579738035196 as 151 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 8500... with 0
+INFO  bittorrent   ▶ kodiPlayback     [0mPlayback loop
+INFO  bittorrent   ▶ findNextFile     [0mNext file prepared: "Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E02 - Camera Shy (1080p AMZN WEB-DL x265 Silence).mkv"
+INFO  bittorrent   ▶ kodiPlayback     [0mGot playback: 0.000000s / 0.000000s
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579738035196 as 75 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870581344697023 as 75 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870579738035196 as 50 MB
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870581344697023 as 101 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  api          ▶ func1            [0mOnPlay. Resume check. Resume: (*uid.Resume)(nil), StoredResume: &uid.Resume{Position:0, Total:0}
+INFO  api          ▶ 2                [0mOnPlay. Seeking to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  api          ▶ 2                [0mOnPlay. Triggering Seek to 0
+INFO  bittorrent   ▶ AdjustMemorySize  [0mAdjusting memory size to 168 MB!
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E02 - Camera Shy (1080p AMZN WEB-DL x265 Silence).mkv (1.7 GB / 18 GB). Desired: 21 MB. Pieces: 284-287 + 485-487, PieceLength: 8.4 MB, Pre: 34 MB, Post: 25 MB, WithOffset: 0 / 1684170796 (2384304084)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 27%, Sp: 5.7 MB / 71 kB, Con: 52/528 + 16/1420, Pi: [284:97, 285:0, 286:0, 287:0, 485:6, 486:0, 487:86]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 56%, Sp: 8.1 MB / 56 kB, Con: 52/528 + 16/1424, Pi: [284:100, 285:78, 286:85, 287:0, 485:30, 486:0, 487:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 87%, Sp: 10 MB / 50 kB, Con: 52/528 + 16/1429, Pi: [284:100, 285:100, 286:100, 287:53, 485:97, 486:61, 487:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 12 MB / 58 kB, Con: 52/528 + 17/1429, Pi: [284:100, 285:100, 286:100, 287:99, 485:99, 486:100, 487:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 11 MB / 109 kB, Con: 51/528 + 19/1429, Pi: [284:100, 285:100, 286:100, 287:100, 485:100, 486:100, 487:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{284:1, 285:1, 286:1, 287:1, 485:1, 486:1, 487:1}
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ playbackEnded    [0mStopped playback
+INFO  bittorrent   ▶ UpdateWatched    [0mCurrently at 1.459404%, KodiID: 0
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting fast resume data at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.fastresume
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.5628569c5b085899d2433da4b5ea95b5a95e1cdd.memory
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) removed
+INFO  bittorrent   ▶ func1            [0mRemoved Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) from database
+[33mWARN  api          ▶ func1            [0mOnPlay. No active player found
+[GIN] 2026/12/21 - 16:31:05 | 302 |  5.093465981s |    304 B |       127.0.0.1 | GET      "/library/play/show/259909/season/1/episode/1?doresume=false"
+[GIN] 2026/12/21 - 16:31:05 | 200 |   60.307416ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/1/infolabels"
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "episode",
+  KodiID: 0,
+  TMDBId: 5498853,
+  ShowID: 259909,
+  Season: 1,
+  Episode: 1,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 31, 7, 999336942, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) resumed
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ GetCandidateFiles  [0mThere are 10 candidate files
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) checked
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ AdjustMemorySize  [0mAdjusting memory size to 210 MB!
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[31mERRO  bittorrent   ▶ func1            [0mRecovered libtorrent call for torrent 5628569c5b085899d2433da4b5ea95b5a95e1cdd: std::bad_alloc
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv (1.8 GB / 18 GB). Desired: 21 MB. Pieces: 706-710 + 925-926, PieceLength: 8.4 MB, Pre: 42 MB, Post: 17 MB, WithOffset: 0 / 1832320037 (5927142363)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 0/531 + 0/1036, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 0/532 + 10/1204, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 2.1 kB / 0 B, Con: 12/532 + 3/1236, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 2%, Sp: 117 kB / 0 B, Con: 12/532 + 4/1295, Pi: [706:15, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 4%, Sp: 479 kB / 0 B, Con: 12/532 + 6/1394, Pi: [706:34, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 9%, Sp: 794 kB / 0 B, Con: 13/532 + 7/1450, Pi: [706:63, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 17%, Sp: 1.5 MB / 0 B, Con: 15/532 + 8/1448, Pi: [706:75, 707:0, 708:0, 709:0, 710:0, 925:46, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 28%, Sp: 2.4 MB / 0 B, Con: 16/532 + 9/1419, Pi: [706:75, 707:32, 708:1, 709:0, 710:0, 925:89, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 41%, Sp: 3.4 MB / 0 B, Con: 16/532 + 9/1419, Pi: [706:75, 707:88, 708:15, 709:9, 710:0, 925:98, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 58%, Sp: 4.7 MB / 0 B, Con: 15/532 + 9/1419, Pi: [706:76, 707:99, 708:82, 709:14, 710:36, 925:98, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 68%, Sp: 5.1 MB / 0 B, Con: 15/532 + 11/1419, Pi: [706:76, 707:99, 708:100, 709:66, 710:37, 925:99, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 78%, Sp: 5.3 MB / 0 B, Con: 16/532 + 10/1418, Pi: [706:76, 707:100, 708:100, 709:100, 710:70, 925:99, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 82%, Sp: 4.8 MB / 0 B, Con: 17/532 + 10/1417, Pi: [706:77, 707:100, 708:100, 709:100, 710:99, 925:99, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 86%, Sp: 4.3 MB / 0 B, Con: 18/532 + 10/1405, Pi: [706:78, 707:100, 708:100, 709:100, 710:100, 925:100, 926:25]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 90%, Sp: 4.0 MB / 0 B, Con: 18/532 + 10/1405, Pi: [706:80, 707:100, 708:100, 709:100, 710:100, 925:100, 926:54]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 95%, Sp: 3.7 MB / 0 B, Con: 18/532 + 10/1405, Pi: [706:83, 707:100, 708:100, 709:100, 710:100, 925:100, 926:82]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 98%, Sp: 3.7 MB / 0 B, Con: 19/532 + 10/1403, Pi: [706:86, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 98%, Sp: 3.4 MB / 0 B, Con: 19/532 + 11/1403, Pi: [706:91, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 2.8 MB / 0 B, Con: 21/532 + 13/1402, Pi: [706:97, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 2.4 MB / 0 B, Con: 22/532 + 13/1419, Pi: [706:100, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{706:1, 707:1, 708:1, 709:1, 710:1, 925:1, 926:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:31:28 | 302 | 20.070539756s |    292 B |       127.0.0.1 | GET      "/play?doresume=false&episode=1&season=1&show=259909&tmdb=5498853&type=episode&uri=%2Fstorage%2Femulated%2F0%2FAndroid%2Fdata%2Forg.xbmc.kodi%2Ffiles%2F.kodi%2Ftemp%2Felementum%2F5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent"
+[GIN] 2026/12/21 - 16:31:28 | 200 |    40.12775ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/1/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870688161907865 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870688201419282 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870688254747115 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870688280656031 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  api          ▶ func1            [0mOnPlay. Resume check. Resume: (*uid.Resume)(nil), StoredResume: &uid.Resume{Position:0, Total:0}
+INFO  api          ▶ 2                [0mOnPlay. Seeking to 0
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+[33mWARN  bittorrent   ▶ kodiPlayback     [0mPlayback was unable to start after 60 seconds. Aborting...
+INFO  bittorrent   ▶ RemoveTorrent    [0mRemoving torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ Drop             [0mDropping torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ func1            [0mRemoving the torrent without deleting files after playing ...
+INFO  bittorrent   ▶ func1            [0mDeleting torrent file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent
+INFO  bittorrent   ▶ func1            [0mDeleting fast resume data at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.fastresume
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_removed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) removed
+INFO  bittorrent   ▶ func1            [0mDeleting storage type file at /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/.5628569c5b085899d2433da4b5ea95b5a95e1cdd.memory
+INFO  bittorrent   ▶ func1            [0mRemoved Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) from database
+[33mWARN  api          ▶ func1            [0mOnPlay. No active player found
+[GIN] 2026/12/21 - 16:32:34 | 302 |  5.028703397s |    304 B |       127.0.0.1 | GET      "/library/play/show/259909/season/1/episode/1?doresume=false"
+[GIN] 2026/12/21 - 16:32:34 | 200 |   55.242166ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/1/infolabels"
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "episode",
+  KodiID: 0,
+  TMDBId: 5498853,
+  ShowID: 259909,
+  Season: 1,
+  Episode: 1,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ AddTorrent       [0mAdding torrent with options: bittorrent.AddOptions{URI:"/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent", Paused:false, DownloadStorage:1, FirstTime:true, AddedTime:time.Date(2026, time.December, 21, 16, 32, 36, 905955436, time.Local)}
+INFO  bittorrent   ▶ AddTorrent       [0mSetting save path to /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum
+[32mNOTI  bittorrent   ▶ logAlerts        [0madd_torrent_alert: added torrent: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_resumed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) resumed
+[32mNOTI  bittorrent   ▶ logAlerts        [0mtorrent_checked_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence) checked
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ AddTorrent       [0mSetting sequential download to: false
+INFO  bittorrent   ▶ AddTorrent       [0mAdding new torrent item with url: /storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/temp/elementum/5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent
+INFO  bittorrent   ▶ NewTorrent       [0mAdding torrent with storage: Memory
+INFO  bittorrent   ▶ addTorrent       [0mDownloading Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ GetCandidateFiles  [0mThere are 10 candidate files
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ AdjustMemorySize  [0mAdjusting memory size to 210 MB!
+[31mERRO  bittorrent   ▶ func1            [0mRecovered libtorrent call for torrent 5628569c5b085899d2433da4b5ea95b5a95e1cdd: std::bad_alloc
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv (1.8 GB / 18 GB). Desired: 21 MB. Pieces: 706-710 + 925-926, PieceLength: 8.4 MB, Pre: 42 MB, Post: 17 MB, WithOffset: 0 / 1832320037 (5927142363)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 5/532 + 13/1039, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 0%, Sp: 0 B / 0 B, Con: 5/532 + 13/1039, Pi: [706:0, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 4%, Sp: 98 kB / 0 B, Con: 17/532 + 4/1236, Pi: [706:28, 707:0, 708:0, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 24%, Sp: 1.8 MB / 0 B, Con: 18/532 + 4/1233, Pi: [706:93, 707:70, 708:5, 709:0, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 40%, Sp: 3.6 MB / 0 B, Con: 19/532 + 7/1261, Pi: [706:94, 707:89, 708:81, 709:19, 710:0, 925:0, 926:0]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 57%, Sp: 4.8 MB / 0 B, Con: 21/532 + 8/1259, Pi: [706:95, 707:89, 708:83, 709:100, 710:26, 925:0, 926:4]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 76%, Sp: 6.0 MB / 0 B, Con: 22/532 + 7/1259, Pi: [706:99, 707:96, 708:89, 709:100, 710:79, 925:65, 926:8]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 95%, Sp: 7.1 MB / 0 B, Con: 21/532 + 7/1259, Pi: [706:100, 707:97, 708:93, 709:100, 710:84, 925:100, 926:91]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 97%, Sp: 6.5 MB / 0 B, Con: 21/532 + 12/1259, Pi: [706:100, 707:99, 708:95, 709:100, 710:86, 925:100, 926:98]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 97%, Sp: 5.4 MB / 0 B, Con: 21/532 + 15/1259, Pi: [706:100, 707:100, 708:97, 709:100, 710:88, 925:100, 926:99]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 98%, Sp: 4.4 MB / 0 B, Con: 21/532 + 14/1259, Pi: [706:100, 707:100, 708:99, 709:100, 710:91, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 3.7 MB / 0 B, Con: 22/532 + 14/1259, Pi: [706:100, 707:100, 708:100, 709:100, 710:95, 925:100, 926:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 3.1 MB / 0 B, Con: 22/532 + 16/1261, Pi: [706:100, 707:100, 708:100, 709:100, 710:100, 925:100, 926:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{706:1, 707:1, 708:1, 709:1, 710:1, 925:1, 926:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:32:49 | 302 | 13.078201283s |    292 B |       127.0.0.1 | GET      "/play?doresume=false&episode=1&season=1&show=259909&tmdb=5498853&type=episode&uri=%2Fstorage%2Femulated%2F0%2FAndroid%2Fdata%2Forg.xbmc.kodi%2Ffiles%2F.kodi%2Ftemp%2Felementum%2F5628569c5b085899d2433da4b5ea95b5a95e1cdd.torrent"
+[GIN] 2026/12/21 - 16:32:50 | 200 |   64.752667ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/1/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870770095245303 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870770133888469 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870770192279636 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E01 - A Beating Heart... (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870770213651219 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  api          ▶ func1            [0mOnPlay. Resume check. Resume: (*uid.Resume)(nil), StoredResume: &uid.Resume{Position:0, Total:0}
+INFO  api          ▶ 2                [0mOnPlay. Seeking to 0
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+INFO  api          ▶ 2                [0mOnPlay. Waiting for available duration
+[33mWARN  api          ▶ func1            [0mOnPlay. Player has been seeked already
+[GIN] 2026/12/21 - 16:33:13 | 302 |  5.211716314s |    203 B |       127.0.0.1 | GET      "/library/play/show/259909/season/1/episode/3?doresume=false"
+[GIN] 2026/12/21 - 16:33:13 | 200 |   64.928749ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/3/infolabels"
+INFO  api          ▶ func1            [0mPlaying item: bittorrent.PlayerParams{
+  Playing: false,
+  Paused: false,
+  Seeked: false,
+  WasPlaying: false,
+  WasSeeked: false,
+  DoneAudio: false,
+  DoneSubtitles: false,
+  Background: false,
+  UpNextOff: false,
+  KodiPosition: -1,
+  WatchedProgress: 0.0,
+  WatchedTime: 0.0,
+  VideoDuration: 0.0,
+  URI: "",
+  OriginalIndex: -1,
+  FileIndex: -1,
+  NextOriginalIndex: -1,
+  NextFileIndex: -1,
+  ResumeToken: "",
+  ResumeHash: "5628569c5b085899d2433da4b5ea95b5a95e1cdd",
+  ResumePlayback: 2,
+  TraktScrobbled: false,
+  ContentType: "episode",
+  KodiID: 0,
+  TMDBId: 6192927,
+  ShowID: 259909,
+  Season: 1,
+  Episode: 3,
+  AbsoluteNumber: 0,
+  Query: "",
+  FileMatch: "",
+  SkipFileDialog: false,
+  MinSize: -1,
+  SizeAtStart: false,
+  UpNextSent: false,
+  External: false,
+  UIDs: nil,
+  Resume: nil,
+  StoredResume: nil,
+}
+INFO  bittorrent   ▶ resumeTorrent    [0mResuming Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ Resume           [0mResuming torrent: 5628569c5b085899d2433da4b5ea95b5a95e1cdd
+INFO  bittorrent   ▶ GetCandidateFiles  [0mThere are 10 candidate files
+INFO  bittorrent   ▶ processMetadata  [0mChosen file: Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv
+INFO  bittorrent   ▶ processMetadata  [0mSaving torrent to database
+INFO  bittorrent   ▶ processMetadata  [0mSetting piece priorities
+INFO  bittorrent   ▶ AdjustMemorySize  [0mAdjusting memory size to 210 MB!
+INFO  bittorrent   ▶ Buffer           [0mSetting buffer for file: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv (1.8 GB / 18 GB). Desired: 21 MB. Pieces: 486-489 + 706-707, PieceLength: 8.4 MB, Pre: 34 MB, Post: 17 MB, WithOffset: 0 / 1841494095 (4080863153)
+INFO  bittorrent   ▶ playerLoop       [0mBuffer loop
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 34%, Sp: 81 kB / 4.2 kB, Con: 34/532 + 26/1225, Pi: [486:1, 487:0, 488:0, 489:5, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 40%, Sp: 478 kB / 3.7 kB, Con: 35/532 + 27/1224, Pi: [486:1, 487:0, 488:0, 489:39, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 57%, Sp: 1.6 MB / 2.9 kB, Con: 35/532 + 26/1231, Pi: [486:2, 487:0, 488:45, 489:97, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 81%, Sp: 4.1 MB / 2.6 kB, Con: 35/532 + 25/1236, Pi: [486:42, 487:64, 488:85, 489:98, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 90%, Sp: 4.4 MB / 2.1 kB, Con: 35/532 + 26/1236, Pi: [486:87, 487:68, 488:88, 489:99, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 93%, Sp: 4.0 MB / 1.7 kB, Con: 35/532 + 26/1236, Pi: [486:98, 487:70, 488:90, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 94%, Sp: 3.3 MB / 1.6 kB, Con: 35/532 + 26/1236, Pi: [486:99, 487:74, 488:93, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 95%, Sp: 2.8 MB / 1.2 kB, Con: 35/532 + 27/1236, Pi: [486:100, 487:78, 488:96, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 97%, Sp: 2.5 MB / 4.6 kB, Con: 35/532 + 26/1236, Pi: [486:100, 487:83, 488:100, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 98%, Sp: 2.2 MB / 6.9 kB, Con: 35/532 + 26/1236, Pi: [486:100, 487:92, 488:100, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 99%, Sp: 2.0 MB / 35 kB, Con: 35/532 + 26/1358, Pi: [486:100, 487:99, 488:100, 489:100, 706:100, 707:100]
+[32mNOTI  bittorrent   ▶ logAlerts        [0mcache_flushed_alert: Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ bufferTickerEvent  [0mBuffer. Pr: 100%, Sp: 1.7 MB / 41 kB, Con: 36/532 + 26/1358, Pi: [486:100, 487:100, 488:100, 489:100, 706:100, 707:100]
+INFO  bittorrent   ▶ bufferFinishedEvent  [0mBuffer finished: true, map[int]float64{486:1, 487:1, 488:1, 489:1, 706:1, 707:1}
+INFO  bittorrent   ▶ kodiPlayback     [0mWaiting for playback...
+[GIN] 2026/12/21 - 16:33:28 | 302 | 12.506342536s |    287 B |       127.0.0.1 | GET      "/play?doresume=false&episode=3&resume=5628569c5b085899d2433da4b5ea95b5a95e1cdd&season=1&show=259909&tmdb=6192927&type=episode"
+[GIN] 2026/12/21 - 16:33:28 | 200 |   44.639333ms |    14 kB |       127.0.0.1 | GET      "/show/259909/season/1/episode/3/infolabels"
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870808468462240 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870808507984656 as 8.4 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870808566334239 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+INFO  bittorrent   ▶ Open             [0mOpening /Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv
+[32mNOTI  bittorrent   ▶ Open             [0m/Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)/Dexter Resurrection (2025) - S01E03 - Backseat Driver (1080p AMZN WEB-DL x265 Silence).mkv belongs to torrent Dexter - Resurrection (2025) S01 (1080p AMZN WEB-DL x265 10bit EAC3 5.1 Silence)
+INFO  bittorrent   ▶ ResetReaders     [0mSetting readahead for reader 1797870808595830323 as 193 MB
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Seek             [0mSeeking at 0... with 0
+INFO  bittorrent   ▶ Close            [0mClosing file...
+[33mWARN  api          ▶ func1            [0mOnPlay. Player has been seeked already
+[33mWARN  bittorrent   ▶ kodiPlayback     [0mPlayback was unable to start after 60 seconds. Aborting...

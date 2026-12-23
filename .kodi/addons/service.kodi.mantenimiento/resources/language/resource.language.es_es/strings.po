@@ -1,0 +1,16 @@
+msgid ""
+msgstr ""
+"Language: es_ES\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30000"
+msgid "Recordatorios"
+msgstr "Recordatorios"
+
+msgctxt "#30001"
+msgid "Enable reminders"
+msgstr "Activar recordatorios"
+
+msgctxt "#30002"
+msgid "Reminder interval in days"
+msgstr "Intervalo del recordatorio en días"

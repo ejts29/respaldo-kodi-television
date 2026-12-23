@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+
+from core import urlparse as alfa_urlparse
+import re
+
+from core import httptools
+from core import scrapertools
+from lib import jsunpack
+from platformcode import logger
+
+kwargs = {'set_tls': True, 'set_tls_min': True, 'retries_cloudflare': 0, 'ignore_response_code': True, 
+          'timeout': 5, 'cf_assistant': False}
+
+def test_video_exists(page_url):
+    logger.info("(page_url='%s')" % page_url)
+    global data, response
+    response = httptools.downloadpage(page_url, **kwargs)
+    data = response.data
+    data = re.sub(r"\n|\r|\t|\s{2}", "", data)
+    if data == "File was deleted" or data == '':
+        return False, "[mp4upload] El video ha sido borrado"
+
+
+def get_video_url(page_url, premium=False, user="", password="", video_password=""):
+    logger.info("(page_url='%s')" % page_url)
+    global data, response
+    # data = re.sub(r"\n|\r|\t|\s{2}", "", httptools.downloadpage(page_url).data)
+    if "p.a.c.k.e.r" in data:
+        match = scrapertools.find_single_match(data, "<script type='text/javascript'>(.*?)</script>")
+        data = jsunpack.unpack(match)
+        data = data.replace("\\'", "'")
+    media_url = scrapertools.find_single_match(data, 'src:\s"([^"]+)"')
+    if not media_url:
+        media_url = scrapertools.find_single_match(data, '"file":"([^"]+)')
+    if not media_url:
+        media_url = scrapertools.find_single_match(data, 'src:"([^"]+)')
+    ext = media_url[-4:]
+    media_url = alfa_urlparse.add_url_headers(media_url, {'verifypeer': 'false', 'referer': u'{}'.format(page_url)})
+    video_urls = list()
+    video_urls.append([ext + " [mp4upload]", media_url])
+    return video_urls

@@ -1,0 +1,540 @@
+{
+    "action": "menu",
+    "alive": "??",
+    "category": "Dontorrent",
+    "channel": "downloads",
+    "clean_plot": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y m\u00e1s locos d\u00edas de su vida e intenta cumplir una peque\u00f1a promesa que le hizo a su hija.",
+    "contentAction": "play",
+    "contentChannel": "dontorrent",
+    "context": [
+        "buscar_trailer",
+        {
+            "action": "config_item",
+            "channel": "filtertools",
+            "list_language": [
+                "LAT",
+                "CAST",
+                "VOSE",
+                "VOS",
+                "VO",
+                "No filtrar"
+            ],
+            "list_quality": [
+                "BluRay",
+                "1080p",
+                "HD",
+                "Rip",
+                "MicroHD",
+                "720p",
+                "2160p",
+                "4K",
+                "3D",
+                "RHDTV",
+                "DVDSCR",
+                "DVDR",
+                "CAM",
+                "Screener",
+                "TS",
+                "no filtrar"
+            ],
+            "title": "FILTRO: Configurar"
+        },
+        {
+            "action": "copy_file",
+            "module": "url",
+            "title": "Copiar a Mis Torrents"
+        },
+        {
+            "action": "save_from_context",
+            "channel": "filtertools",
+            "from_channel": "dontorrent",
+            "title": "FILTRO: A\u00f1adir 'CAST'"
+        }
+    ],
+    "downloadCompleted": 0,
+    "downloadFilename": ":ELEMENTUM: Un mal d\u00eda (Bad Day) (2026) [4K 2160p][Esp]",
+    "downloadProgress": 0,
+    "downloadQueued": 0,
+    "downloadServer": {
+        "server": "torrent",
+        "url": "/storage/emulated/0/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.alfa/downloads/Elementum/torrents_elementum/1f4eba1a588df9b615df958f2d2dab8d23aba8e6.torrent"
+    },
+    "downloadSize": 0,
+    "downloadStatus": 3,
+    "fanart": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+    "from_channel": "dontorrent",
+    "headers": {
+        "Content-Type": "application/x-bittorrent",
+        "Referer": null
+    },
+    "headers_back": "",
+    "infoLabels": {
+        "IMDBNumber": "tt37593192",
+        "castandrole": [
+            [
+                "Adrian Martinez",
+                "Amir"
+            ],
+            [
+                "Allie Trimm",
+                "Sandy"
+            ],
+            [
+                "Amanda Bruton",
+                "Bank Customer #2"
+            ],
+            [
+                "Andre Da Silva",
+                "Motorbike Cop"
+            ],
+            [
+                "Anthony Hoang",
+                "Hospital Security Guard #1"
+            ],
+            [
+                "Ayden Mayeri",
+                "Brianna"
+            ],
+            [
+                "Beck Bennett",
+                "Hal"
+            ],
+            [
+                "Ben Heineman",
+                "Pharmacy Associate"
+            ],
+            [
+                "Ben Schwartz",
+                "Ed Crombie"
+            ],
+            [
+                "Bree Driscoll",
+                "News Anchor"
+            ],
+            [
+                "Brooklyn Sobel",
+                "Classmate #1"
+            ],
+            [
+                "Cameron Diaz",
+                "Joy"
+            ],
+            [
+                "Cheryl Wills",
+                "News Anchor"
+            ],
+            [
+                "Chloe Castro-Santos",
+                "Kristina"
+            ],
+            [
+                "Claire O'Neill",
+                "Your Mom's Iconic Student"
+            ],
+            [
+                "Corey Hibbert",
+                "Bus Driver"
+            ],
+            [
+                "Danielle Brooks",
+                "Detective Jackson"
+            ],
+            [
+                "Dillon David",
+                "Peacocks Soccer Referee"
+            ],
+            [
+                "Dominique Willingham",
+                "Parking Booth Attendant"
+            ],
+            [
+                "Duncan Jui",
+                "High School Gossip Kid"
+            ],
+            [
+                "Ed O'Neill",
+                "Henry"
+            ],
+            [
+                "Edi Patterson",
+                "Leanne"
+            ],
+            [
+                "Edy Modica",
+                "Dolores"
+            ],
+            [
+                "Emma Pearson",
+                "Katie"
+            ],
+            [
+                "Evan Rubin",
+                "City Council Staffer"
+            ],
+            [
+                "Evelyn Szeto",
+                "Evelyn"
+            ],
+            [
+                "Giuseppe Ardizzone",
+                "Construction Worker #1"
+            ],
+            [
+                "Grace Moran",
+                "Peacocks Soccer Player"
+            ],
+            [
+                "Hart Szymanski",
+                "Soccer Family Photo Son #1"
+            ],
+            [
+                "Iv\u00e1n Carlo",
+                "MTA Employee"
+            ],
+            [
+                "J. Zane Stephens",
+                "Bank Customer #1"
+            ],
+            [
+                "Jack Moran",
+                "Soccer Family Photo Son #2"
+            ],
+            [
+                "Jake Szymanski",
+                "Whistling Soccer Referee"
+            ],
+            [
+                "Jamie Stelter",
+                "News Anchor"
+            ],
+            [
+                "Jeaniene Green",
+                "Mail Carrier"
+            ],
+            [
+                "Jemma Bauman",
+                "Not Katie"
+            ],
+            [
+                "Jennifer Cannon",
+                "Waitress"
+            ],
+            [
+                "Jessica Belkin",
+                "Bella"
+            ],
+            [
+                "Jessica Pimentel",
+                "Olivia"
+            ],
+            [
+                "Joe Lisi",
+                "Diner Owner"
+            ],
+            [
+                "John Higgins",
+                "Detective Madewell"
+            ],
+            [
+                "Jose Febus",
+                "Gary (Bank Security)"
+            ],
+            [
+                "Josh Lakatos",
+                "Officer Robinson"
+            ],
+            [
+                "Josh Tobin",
+                "TIkTok JFK Passenger"
+            ],
+            [
+                "K Callan",
+                "Ruth"
+            ],
+            [
+                "Kai Bauman",
+                "TIkTok Girl"
+            ],
+            [
+                "Kevin Chapman",
+                "Captain Thompson"
+            ],
+            [
+                "Krishna Sistla Ward",
+                "Pottery Barn Woman"
+            ],
+            [
+                "Kristopher Charles",
+                "Katie's Coach"
+            ],
+            [
+                "Lesley Billingslea",
+                "Patrol Cop"
+            ],
+            [
+                "Liza Lapira",
+                "Lauryn"
+            ],
+            [
+                "Luke Dodge",
+                "Keanu"
+            ],
+            [
+                "Luke Lenza",
+                "Bellone"
+            ],
+            [
+                "Lulu Szymanski",
+                "Peacocks Soccer Goalie"
+            ],
+            [
+                "Lyman Chen",
+                "Pharmacist"
+            ],
+            [
+                "Manny Joseph",
+                "Taxes Man in Diner"
+            ],
+            [
+                "Mark Duplass",
+                "Andrew"
+            ],
+            [
+                "Mark Fichera",
+                "Mike"
+            ],
+            [
+                "Mark Moran",
+                "Soccer Family Photo Dad"
+            ],
+            [
+                "Max Lamberg",
+                "High School Gossip Kid"
+            ],
+            [
+                "Melissa Maxwell",
+                "Judge"
+            ],
+            [
+                "Melodie Rose Romano",
+                "Dayna"
+            ],
+            [
+                "Michael Everett Johnson",
+                "TikTok Angry Man"
+            ],
+            [
+                "Molly Moran",
+                "Soccer Family Photo Mom"
+            ],
+            [
+                "Natalia Brodka",
+                "Andrew's Daughter"
+            ],
+            [
+                "Orien Elizabeth",
+                "Hospital Security Guard #2"
+            ],
+            [
+                "P.J. Byrne",
+                "Ken Roman"
+            ],
+            [
+                "Pat Kiernan",
+                "News Anchor"
+            ],
+            [
+                "Patrick Harvey",
+                "Man Who Stole Girlfriend's Identity"
+            ],
+            [
+                "Paul Kloss",
+                "Police Station Pervert"
+            ],
+            [
+                "Perry Strong",
+                "DMV Man in Diner"
+            ],
+            [
+                "Retta",
+                "Maria"
+            ],
+            [
+                "Rhenzy Feliz",
+                "Casey"
+            ],
+            [
+                "Rob Corddry",
+                "Miles Thomas"
+            ],
+            [
+                "Robert Peterpaul",
+                "Radio DJ"
+            ],
+            [
+                "Sabira Mokhtar",
+                "Find Joy Student"
+            ],
+            [
+                "Sally Moran",
+                "Soccer Family Photo Daughter #2"
+            ],
+            [
+                "Sherry Cola",
+                "Leora"
+            ],
+            [
+                "Sidney Allen",
+                "Tow Truck Driver"
+            ],
+            [
+                "Steve Witting",
+                "Joy's Attorney"
+            ],
+            [
+                "Thomas Lowry",
+                "Construction Worker #2"
+            ],
+            [
+                "Tim Dorsey",
+                "Jessop"
+            ],
+            [
+                "Willa Szymanski",
+                "Soccer Family Photo Daughter #1"
+            ]
+        ],
+        "country": "EEUU, US",
+        "director": "Jake Szymanski",
+        "duration": 6180,
+        "fanart": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+        "genre": "Comedia",
+        "homepage": "https://www.netflix.com/es/title/81481306",
+        "imdb_id": "tt37593192",
+        "mediatype": "movie",
+        "original_language": "en",
+        "originaltitle": "Bad Day",
+        "plot": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y m\u00e1s locos d\u00edas de su vida e intenta cumplir una peque\u00f1a promesa que le hizo a su hija.",
+        "popularity": 97.9565,
+        "quality": "4k 2160p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]",
+        "rating": 6.2,
+        "release_date": "11/12/2026",
+        "status": "Released",
+        "tagline": "\"Una peque\u00f1a promesa. Un muy mal d\u00eda\"",
+        "thumbnail": "https://image.tmdb.org/t/p/original/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+        "title": "Un mal d\u00eda",
+        "tmdb_id": "1515392",
+        "tvshowtitle": "",
+        "votes": 219,
+        "writer": "Laura Solon",
+        "year": 2026
+    },
+    "language": [
+        "CAST"
+    ],
+    "list_language": [
+        "LAT",
+        "CAST",
+        "VOSE",
+        "VOS",
+        "VO"
+    ],
+    "list_quality": [
+        "BluRay",
+        "1080p",
+        "HD",
+        "Rip",
+        "MicroHD",
+        "720p",
+        "2160p",
+        "4K",
+        "3D",
+        "RHDTV",
+        "DVDSCR",
+        "DVDR",
+        "CAM",
+        "Screener",
+        "TS"
+    ],
+    "matches": [],
+    "matches_cached": [
+        {
+            "language": [
+                "CAST"
+            ],
+            "media_path": "pelicula",
+            "mediatype": "movie",
+            "quality": "X265 1080p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]",
+            "server": "torrent",
+            "size": 3532.8,
+            "title": "Un mal dia",
+            "tmdb_id": "1515392",
+            "torrent_info": "3,45 G\u00b7B (Un mal dia)",
+            "url": "magnet:?xt=urn:btih:5a50878ea85beb3449f893fffabc0349ba902da1&amp;dn=Un+mal+d%C3%ADa+(2026)+%5Bx265+1080p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+            "year": "2026"
+        },
+        {
+            "language": [
+                "CAST"
+            ],
+            "media_path": "pelicula",
+            "mediatype": "movie",
+            "quality": "Bluray 1080p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]",
+            "server": "torrent",
+            "size": 6440.96,
+            "title": "Un mal dia",
+            "tmdb_id": "1515392",
+            "torrent_info": "6,29 G\u00b7B (Un mal dia)",
+            "url": "magnet:?xt=urn:btih:87e7e05f8303e7cd01b5da6f6c0b2e378bac68c6&amp;dn=Un+mal+d%C3%ADa+(Bad+Day)+(2026)+%5BBluray+1080p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+            "year": "2026"
+        },
+        {
+            "language": [
+                "CAST"
+            ],
+            "media_path": "pelicula",
+            "mediatype": "movie",
+            "quality": "Bluray 720p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]",
+            "server": "torrent",
+            "size": 2775.04,
+            "title": "Un mal dia",
+            "tmdb_id": "1515392",
+            "torrent_info": "2,71 G\u00b7B (Un mal dia)",
+            "url": "magnet:?xt=urn:btih:2436626037862c4f90b7e5b400c37acc13affb3b&amp;dn=Un+mal+d%C3%ADa+(Bad+Day)+(2026)+%5BBluray+720p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+            "year": "2026"
+        },
+        {
+            "language": [
+                "CAST"
+            ],
+            "media_path": "pelicula",
+            "mediatype": "movie",
+            "quality": "4k 2160p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]",
+            "server": "torrent",
+            "size": 10536.96,
+            "title": "Un mal dia",
+            "tmdb_id": "1515392",
+            "torrent_info": "10,29 G\u00b7B (Un mal dia)",
+            "url": "magnet:?xt=urn:btih:1f4eba1a588df9b615df958f2d2dab8d23aba8e6&amp;dn=Un+mal+d%C3%ADa+(Bad+Day)+(2026)+%5B4K+2160p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+            "year": "2026"
+        }
+    ],
+    "path": "1797859657.8577747.json",
+    "play_type": "Ver",
+    "season_search": "Un Mal Dia",
+    "server": "torrent",
+    "setMimeType": "application/vnd.apple.mpegurl",
+    "size": 10536.96,
+    "thumbnail": "https://image.tmdb.org/t/p/original/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+    "title": "[[COLOR yellow]?[/COLOR]] [COLOR yellow][Torrent][/COLOR] [COLOR limegreen][4k 2160p [COLOR limegreen]BT[/COLOR][COLOR red]Digg[/COLOR]][/COLOR] [COLOR red]['CAST'][/COLOR] [10,29 G\u00b7B (Un mal dia) Magnet]",
+    "torr_folder": "Un mal d\u00eda (Bad Day) (2026) [4K 2160p][Esp]",
+    "torrent_info": "[10,29 G\u00b7B (Un mal dia) Magnet]",
+    "url": "magnet:?xt=urn:btih:1f4eba1a588df9b615df958f2d2dab8d23aba8e6&amp;dn=Un+mal+d%C3%ADa+(Bad+Day)+(2026)+%5B4K+2160p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+    "url_control": "magnet:?xt=urn:btih:1f4eba1a588df9b615df958f2d2dab8d23aba8e6&amp;dn=Un+mal+d%C3%ADa+(Bad+Day)+(2026)+%5B4K+2160p%5D%5BEsp%5D&amp;tr=udp://tracker.openbittorrent.com:80&amp;tr=udp://tracker.opentrackr.org:1337/announce",
+    "url_save_rec": [
+        "https://dontorrent.bargains/pelicula/31395/Un-mal-da",
+        {}
+    ],
+    "url_tvshow": "https://dontorrent.bargains/pelicula/31395/Un-mal-da",
+    "video_path": false
+}

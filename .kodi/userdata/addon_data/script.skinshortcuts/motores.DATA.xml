@@ -1,0 +1,38 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<shortcuts>
+	<shortcut>
+		<label>Alfa</label>
+		<label2>Custom item</label2>
+		<defaultID>alfa</defaultID>
+		<icon>special://skin/extras/icons/video-addons.png</icon>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alfa/",return)</action>
+	</shortcut>
+	<shortcut>
+		<label>Balandro</label>
+		<label2>Custom item</label2>
+		<defaultID>balandro</defaultID>
+		<icon>special://skin/extras/icons/video-addons.png</icon>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.balandro/",return)</action>
+	</shortcut>
+	<shortcut>
+		<label>Elementum</label>
+		<label2>Custom item</label2>
+		<defaultID>elementum</defaultID>
+		<icon>special://skin/extras/icons/video-addons.png</icon>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.elementum/",return)</action>
+	</shortcut>
+	<shortcut>
+		<label>Jacktook</label>
+		<label2>Custom item</label2>
+		<defaultID>jacktook</defaultID>
+		<icon>special://skin/extras/icons/video-addons.png</icon>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.jacktook/",return)</action>
+	</shortcut>
+	<shortcut>
+		<label>TMDb Helper</label>
+		<label2>Custom item</label2>
+		<defaultID>tmdbhelper</defaultID>
+		<icon>special://skin/extras/icons/video-addons.png</icon>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.themoviedb.helper/",return)</action>
+	</shortcut>
+</shortcuts>
